@@ -1,0 +1,255 @@
+{
+  "issue_date": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "schema_version": 3,
+  "source_urls": [
+    "https://github.com/trending?since=weekly",
+    "https://github.com/trending/python?since=weekly",
+    "https://github.com/trending/typescript?since=weekly",
+    "https://github.com/trending/javascript?since=weekly",
+    "https://github.com/trending/go?since=weekly",
+    "https://github.com/trending/rust?since=weekly",
+    "https://github.com/trending/swift?since=weekly",
+    "https://github.com/trending/dart?since=weekly",
+    "https://github.com/trending/java?since=weekly"
+  ],
+  "candidate_count": 118,
+  "eligible_count": 100,
+  "history_count": 214,
+  "unseen_count": 36,
+  "editor_note": "本期从前端组件、统一登录、Mac 截图说明、Kubernetes 助手管理和外接显示器控制中挑选。前端组件与桌面工具可从单个页面或一台设备试起；身份服务和集群助手需要更完整的部署与权限管理。",
+  "exclusions": [
+    {
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "source_url": "https://github.com/ZhuLinsen/daily_stock_analysis/blob/6950a271af9dfaddd4333e83f1bb2ee2651761cc/README.md",
+      "reason": "README 主要介绍股票分析和买卖点位，并声明仅供学习研究；本期不将金融决策工具作为通用项目建议。"
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/4575d44819bd9420b2f9462c23e268c233d031c4/README.md",
+      "reason": "README 将用途限定为教育、研究和流程改进，内容聚焦交易策略与金融数据；本期不作为一般软件项目建议。"
+    },
+    {
+      "repo": "bggRGjQaUbCoE/PiliPlus",
+      "source_url": "https://github.com/bggRGjQaUbCoE/PiliPlus/blob/217fb54f51f6764176319bbdedab2a7522d75401/README.md",
+      "reason": "README 说明仅供学习和测试，并要求下载内容在 24 小时内删除，不适合常规使用建议。"
+    },
+    {
+      "repo": "z7786/wenxi",
+      "source_url": "https://github.com/z7786/wenxi/blob/97d6a057c72d9857156a5cbaa6a837b3f47adfe4/docs/LICENSING.md",
+      "reason": "README 指向第三方许可与组合分发说明；其中依赖许可兼容情况尚待确认，本期跳过。"
+    },
+    {
+      "repo": "soxoj/maigret",
+      "source_url": "https://github.com/soxoj/maigret/blob/7a97f29d1c7a786c5bcd589f3c2488d5bc5a0107/README.md",
+      "reason": "项目用于跨网站查找账号线索，README 限定教育及合法用途；为避免泛化到未经授权的个人调查，本期不推荐。"
+    },
+    {
+      "repo": "MorpheApp/morphe-patches",
+      "source_url": "https://github.com/MorpheApp/morphe-patches/blob/c77d3cd1a0c068983060d6d68f59f111df55bf99/README.md",
+      "reason": "README 对 GPLv3 增列 Section 7 条件并要求查阅 NOTICE；它针对第三方应用补丁，使用和分发条件需要逐项核对。"
+    },
+    {
+      "repo": "TeamNewPipe/NewPipe",
+      "source_url": "https://github.com/TeamNewPipe/NewPipe/blob/437228f9c9710c73fba411c2c7e193a31e8bcaa3/README.md",
+      "reason": "项目依赖第三方视频平台接口；平台规则和兼容性可能变化，本期不把它作为通用服务集成方案。"
+    },
+    {
+      "repo": "MewX/light-novel-library_Wenku8_Android",
+      "source_url": "https://github.com/MewX/light-novel-library_Wenku8_Android/blob/304d3784596616a0a316c7bb512828b1b114b8f0/README.md",
+      "reason": "README 的第三方依赖清单含有未明确许可证的组件，且应用涉及第三方小说内容；本期暂不推荐。"
+    },
+    {
+      "repo": "LSPosed/LSPosed",
+      "source_url": "https://github.com/LSPosed/LSPosed/blob/df74d83eb03a44cc6ad268841ac2ada28d077c77/README.md",
+      "reason": "README 要求 Magisk 等系统级环境并通过模块注入运行；权限和适用面都较窄，本期优先选通用工具。"
+    }
+  ],
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "saadeghi/daisyui",
+      "repo_id": "MDEwOlJlcG9zaXRvcnkzMTY4MzY4MTY=",
+      "url": "https://github.com/saadeghi/daisyui",
+      "weekly_stars": 131,
+      "total_stars": 43050,
+      "forks": 1734,
+      "language": "JavaScript",
+      "license": "MIT",
+      "last_push_at": "2026-11-26T11:27:33Z",
+      "source_revision": "42c76795161d81b723988e5b7848c07697abbce0",
+      "evidence_url": "https://github.com/saadeghi/daisyui/blob/42c76795161d81b723988e5b7848c07697abbce0/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/javascript?since=weekly",
+          "rank": 10,
+          "captured_at": "2026-11-29T21:48:34.669199+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "为 Tailwind CSS 网页提供可组合的按钮、表单、导航等样式组件。",
+      "fit_short": "快速统一网页组件样式",
+      "project_fit": "适合已经使用 Tailwind CSS，希望少写重复样式、统一常见页面组件的网页项目。",
+      "example": "给一张设置页使用 daisyUI 的按钮和输入框类名，先对比默认主题下的层级与间距。",
+      "difficulty": "低",
+      "cost": "仓库采用 MIT，组件代码无许可费。构建网页需要 Node.js 和 Tailwind CSS；部署费用取决于网站托管方式。",
+      "caution": "组件类名依赖 Tailwind CSS 与对应版本配置；默认样式不一定符合品牌和无障碍要求，仍需检查颜色对比、键盘操作与窄屏显示。",
+      "first_step": "在一个空白测试页面按固定版本文档安装，放入一个按钮和一个表单组件，检查主题、键盘焦点和手机宽度。",
+      "diagram_title": "用现成样式搭出网页组件",
+      "diagram_steps": [
+        "页面结构与组件需求",
+        "Tailwind 类名应用组件样式",
+        "可预览的统一界面"
+      ]
+    },
+    {
+      "rank": 2,
+      "repo": "keycloak/keycloak",
+      "repo_id": "MDEwOlJlcG9zaXRvcnkxMTEyNTU4OQ==",
+      "url": "https://github.com/keycloak/keycloak",
+      "weekly_stars": 130,
+      "total_stars": 38118,
+      "forks": 9265,
+      "language": "Java",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-11-29T03:06:18Z",
+      "source_revision": "94ec569eb1fb59aa79f5a2dbd5d55621c9436717",
+      "evidence_url": "https://github.com/keycloak/keycloak/blob/94ec569eb1fb59aa79f5a2dbd5d55621c9436717/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/java?since=weekly",
+          "rank": 9,
+          "captured_at": "2026-11-29T21:48:42.317566+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "为网站和服务提供统一登录、用户管理与访问权限控制。",
+      "fit_short": "集中管理应用登录与身份",
+      "project_fit": "适合多个应用需要共用登录入口，并希望自行管理用户、身份来源和权限规则的团队。",
+      "example": "在测试环境注册一个 OIDC 应用，用虚构用户完成登录，再核对退出和不同角色的访问结果。",
+      "difficulty": "高",
+      "cost": "项目采用 Apache-2.0，代码无许可费。运行需要 Java 服务和数据库等资源；服务器、备份及运维会产生成本。",
+      "caution": "身份系统配置错误会影响多个应用的登录；生产环境要审查回调地址、密钥、管理员权限、备份和升级方案。",
+      "first_step": "在隔离环境启动官方开发模式，配置一个测试客户端和两个虚构角色，只验证登录、退出与受限页面。",
+      "diagram_title": "让多个应用共用身份服务",
+      "diagram_steps": [
+        "用户与应用登录请求",
+        "身份服务核对用户和角色",
+        "登录状态与访问权限"
+      ]
+    },
+    {
+      "rank": 3,
+      "repo": "sw33tLie/macshot",
+      "repo_id": "R_kgDORkd0Pg",
+      "url": "https://github.com/sw33tLie/macshot",
+      "weekly_stars": 113,
+      "total_stars": 4394,
+      "forks": 305,
+      "language": "Swift",
+      "license": "GPL-3.0",
+      "last_push_at": "2026-11-24T03:50:41Z",
+      "source_revision": "4d4890150f45607b8ce4a45ecd3493a3c0ca7fb4",
+      "evidence_url": "https://github.com/sw33tLie/macshot/blob/4d4890150f45607b8ce4a45ecd3493a3c0ca7fb4/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/swift?since=weekly",
+          "rank": 16,
+          "captured_at": "2026-11-29T21:48:32.350106+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "在 macOS 上截屏、录屏、标注画面，也能对截图中的文字或区域做遮挡。",
+      "fit_short": "制作带标注的界面说明",
+      "project_fit": "适合需要记录界面问题、制作操作说明或裁切长页面截图的 Mac 用户。",
+      "example": "用测试账号打开网页，截取一处布局问题，加箭头说明位置，并遮挡虚构的账号字段。",
+      "difficulty": "低",
+      "cost": "README 说明应用免费，代码采用 GPL-3.0。仅支持 macOS；录屏和其他系统权限按需授权。",
+      "caution": "截屏可能包含通知、账号或客户信息；遮挡识别不保证找全敏感内容，分享前要人工检查。上传到云盘等功能需另行核对目标和隐私设置。",
+      "first_step": "在不含真实个人资料的测试页面截一张图，只试标注和手动遮挡，放大检查边缘内容后再分享。",
+      "diagram_title": "截取界面并标出问题位置",
+      "diagram_steps": [
+        "测试页面或窗口画面",
+        "截屏后加标注与遮挡",
+        "可复核的说明图片"
+      ]
+    },
+    {
+      "rank": 4,
+      "repo": "kagent-dev/kagent",
+      "repo_id": "R_kgDONtiFDQ",
+      "url": "https://github.com/kagent-dev/kagent",
+      "weekly_stars": 94,
+      "total_stars": 4575,
+      "forks": 953,
+      "language": "Go",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-11-28T04:01:59Z",
+      "source_revision": "68b2d19730327661b186576ecd59144a214a1de7",
+      "evidence_url": "https://github.com/kagent-dev/kagent/blob/68b2d19730327661b186576ecd59144a214a1de7/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/go?since=weekly",
+          "rank": 8,
+          "captured_at": "2026-11-29T21:48:39.592824+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "在 Kubernetes 环境中定义、部署和观察可连接工具的 AI 助手。",
+      "fit_short": "在集群中管理 AI 助手",
+      "project_fit": "适合已有 Kubernetes 环境、需要用配置管理助手、工具权限和运行记录的技术团队。",
+      "example": "在隔离测试集群配置一个只读的运行手册助手，让它回答虚构服务的部署状态，不开放改动集群的工具。",
+      "difficulty": "高",
+      "cost": "仓库采用 Apache-2.0，框架代码无许可费。需要 Kubernetes、数据库等运行资源；选择的模型或 API 可能收费。",
+      "caution": "助手所连工具会继承相应权限；集群、凭据与任务记录需按最小权限管理。生成结果不能替代发布审批或人工运维判断。",
+      "first_step": "先按固定版本安装文档在测试集群部署一个只读示例，使用虚构服务数据检查权限、执行记录和模型账单设置。",
+      "diagram_title": "把助手和工具配置在集群里",
+      "diagram_steps": [
+        "任务说明与只读工具",
+        "集群按配置运行助手",
+        "回答与可检查的运行记录"
+      ]
+    },
+    {
+      "rank": 5,
+      "repo": "MonitorControl/MonitorControl",
+      "repo_id": "MDEwOlJlcG9zaXRvcnkxMDM3ODQxNDI=",
+      "url": "https://github.com/MonitorControl/MonitorControl",
+      "weekly_stars": 89,
+      "total_stars": 34892,
+      "forks": 1055,
+      "language": "Swift",
+      "license": "MIT",
+      "last_push_at": "2026-10-14T15:14:19Z",
+      "source_revision": "7cfe64500d19cbbcbf82121a91c826f658a403bd",
+      "evidence_url": "https://github.com/MonitorControl/MonitorControl/blob/7cfe64500d19cbbcbf82121a91c826f658a403bd/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/swift?since=weekly",
+          "rank": 11,
+          "captured_at": "2026-11-29T21:48:32.350106+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "在 macOS 菜单栏或键盘上调整外接显示器的亮度、音量等设置。",
+      "fit_short": "集中控制多台显示器",
+      "project_fit": "适合连接外接显示器、希望用一个菜单或快捷键调整亮度和音量的 Mac 用户。",
+      "example": "连接支持 DDC/CI 的测试显示器，用菜单栏滑块逐步调低亮度，观察屏幕是否响应。",
+      "difficulty": "低",
+      "cost": "项目标注免费，仓库采用 MIT。需要 macOS 和兼容显示器；部分快捷键功能需要系统辅助功能权限。",
+      "caution": "实际控制能力取决于显示器协议、连接方式和 Mac 机型；不兼容时部分功能可能不可用，软件调光与硬件调光效果也不同。",
+      "first_step": "先核对显示器是否支持 DDC/CI，在菜单栏只调整亮度一档；确认响应后再设置键盘快捷键。",
+      "diagram_title": "从菜单栏调整显示器设置",
+      "diagram_steps": [
+        "外接显示器与连接方式",
+        "选择亮度或音量控制",
+        "屏幕设置发生变化"
+      ]
+    }
+  ]
+}
