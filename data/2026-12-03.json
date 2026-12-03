@@ -1,0 +1,300 @@
+{
+  "issue_date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "schema_version": 3,
+  "source_urls": [
+    "https://github.com/trending?since=weekly",
+    "https://github.com/trending/python?since=weekly",
+    "https://github.com/trending/typescript?since=weekly",
+    "https://github.com/trending/javascript?since=weekly",
+    "https://github.com/trending/go?since=weekly",
+    "https://github.com/trending/rust?since=weekly",
+    "https://github.com/trending/swift?since=weekly",
+    "https://github.com/trending/dart?since=weekly",
+    "https://github.com/trending/java?since=weekly"
+  ],
+  "candidate_count": 120,
+  "eligible_count": 102,
+  "history_count": 229,
+  "unseen_count": 23,
+  "editor_note": "本期从漫画本地阅读、网页自动化测试、可视化数据流程、数据湖表格式和分布式协调中，选出五类工具。Aidoku 与 Selenium 可在单台设备或测试页小范围试用；NiFi 需要 Java 环境，Iceberg 与 ZooKeeper 则更适合已有数据平台或分布式系统的团队。Star 是滚动一周新增量，不是单日增长，也不代表质量。",
+  "exclusions": [
+    {
+      "repo": "Xanerix/guoapp",
+      "source_url": "https://github.com/Xanerix/guoapp/blob/674ebe761d718feb9a7eb898dc9945e36987ad7c/README.md",
+      "reason": "README 说明这是影视应用，包含第三方站点内容源，且明确提示项目处于开发阶段、数据可能随更新丢失；涉及内容权益和数据稳定性，本期不作日常使用推荐。"
+    },
+    {
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "source_url": "https://github.com/ZhuLinsen/daily_stock_analysis/blob/603c6efd8cca3cac45d2a52d2522779000ec1b10/README.md",
+      "reason": "README 主要面向股票分析和买卖点位；本期聚焦通用软件与开发工具，不把金融决策相关项目列入推荐。"
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/9d83e780186940c9e2fff093c8eb5aa9a76ad2c2/README.md",
+      "reason": "README 将用途限定为交易研究、风险复核和流程记录，并明确不是金融建议或自动交易系统；本期不把交易决策工作流列入通用项目推荐。"
+    },
+    {
+      "repo": "z7786/wenxi",
+      "source_url": "https://github.com/z7786/wenxi/blob/97d6a057c72d9857156a5cbaa6a837b3f47adfe4/README.md",
+      "reason": "README 连接多个第三方网盘并包含资源搜索；外部服务条款、账号授权和资源内容权益需逐项核实，因此暂不纳入。"
+    },
+    {
+      "repo": "soxoj/maigret",
+      "source_url": "https://github.com/soxoj/maigret/blob/7ff6b17d46ec233f87eb590561cac775edd3a71a/README.md",
+      "reason": "项目用于跨网站查找账号线索，README 限定教育和合法用途；为避免泛化为未经授权的个人调查，本期跳过。"
+    },
+    {
+      "repo": "bggRGjQaUbCoE/PiliPlus",
+      "source_url": "https://github.com/bggRGjQaUbCoE/PiliPlus/blob/217fb54f51f6764176319bbdedab2a7522d75401/README.md",
+      "reason": "这是第三方视频平台客户端，涉及平台接口和内容使用规则；本期不把第三方媒体客户端作为通用项目建议。"
+    },
+    {
+      "repo": "MorpheApp/morphe-patches",
+      "source_url": "https://github.com/MorpheApp/morphe-patches/blob/00a9d966b24c4c1086a01a496d684cc4b14423cb/README.md",
+      "reason": "README 对 GPLv3 提出额外条件，且项目针对第三方应用补丁；使用与分发条件需要单独审查。"
+    },
+    {
+      "repo": "misakano7545/workbuddy2api-panel",
+      "source_url": "https://github.com/misakano7545/workbuddy2api-panel/blob/d2d131f040e799c4eabb6452ea45423a3a85a278/README.md",
+      "reason": "README 描述将第三方账号 OAuth 接入非官方 API 网关；涉及账号凭据与服务条款，本期不作通用集成建议。"
+    },
+    {
+      "repo": "MewX/light-novel-library_Wenku8_Android",
+      "source_url": "https://github.com/MewX/light-novel-library_Wenku8_Android/blob/c48f5f262def87409e0b2dc87af8e0e2fd4cebcf/README.md",
+      "reason": "README 涉及第三方小说内容，内容授权和部分依赖许可需另行核对；本期暂不收录。"
+    },
+    {
+      "repo": "TeamNewPipe/NewPipe",
+      "source_url": "https://github.com/TeamNewPipe/NewPipe/blob/f74296dd0b956ceddb01875d15fe400eba534166/README.md",
+      "reason": "项目围绕第三方视频平台接口工作，接口兼容和平台规则会变化；本期不把它作为通用服务集成方案。"
+    },
+    {
+      "repo": "LSPosed/LSPosed",
+      "source_url": "https://github.com/LSPosed/LSPosed/blob/df74d83eb03a44cc6ad268841ac2ada28d077c77/README.md",
+      "reason": "README 描述的运行方式需要 Magisk 等系统级环境与模块注入，权限要求高、适用面较窄；本期优先选择普通开发和数据工具。"
+    },
+    {
+      "repo": "Viren070/AIOStreams",
+      "source_url": "https://github.com/Viren070/AIOStreams/blob/ee39ec2a6cff25f25665b54e53c83df1be227351/README.md",
+      "reason": "README 聚合第三方视频插件和下载服务，并要求用户自行确认内容权益与服务条款；不作一般接入建议。"
+    },
+    {
+      "repo": "ComicSparks/jasmine",
+      "source_url": "https://github.com/ComicSparks/jasmine/blob/88e0fe6b6e1f233ac77c97898641b9032563eacc/README.md",
+      "reason": "GitHub 标注 MIT，但 README 又限制商业使用并约束代码和素材分发，许可表述冲突，暂不收录。"
+    },
+    {
+      "repo": "Billionmail/BillionMail",
+      "source_url": "https://github.com/Billionmail/BillionMail/blob/fc36c76c050c3775c5e899faf7403cf0262d2744/README.md",
+      "reason": "最后一次推送记录为 2026-06-11，README 仍描述项目处于社区起步阶段；邮件服务器对安全维护要求高，本期先跳过。"
+    },
+    {
+      "repo": "TGX-Android/Telegram-X",
+      "source_url": "https://github.com/TGX-Android/Telegram-X/blob/7a93ec6ea16da14a215ba6399bf3109730a946c2/README.md",
+      "reason": "这是基于 Telegram API 的第三方 Android 客户端；服务规则和接口兼容需要单独核对，本期不作通用集成建议。"
+    },
+    {
+      "repo": "jean-voila/FeurStagram",
+      "source_url": "https://github.com/jean-voila/FeurStagram/commit/4b6acaed96e3cbd383a48a036cdc899ce5407582",
+      "reason": "采集结果没有可核对的 README 文档，无法据此确认功能和使用边界；跳过并选取下一顺位。"
+    },
+    {
+      "repo": "YuanDevTeam/OneXray",
+      "source_url": "https://github.com/YuanDevTeam/OneXray/blob/f6e128e035ea8fdb9d239ee6d26698be463935bd/README.md",
+      "reason": "README 说明它需要用户自带服务器或订阅，并附有针对 VPN 服务提供者的许可证例外；网络配置和分发条款都较专门，本期不列入一般推荐。"
+    },
+    {
+      "repo": "LiteLDev/LeviLauncher-Android",
+      "source_url": "https://github.com/LiteLDev/LeviLauncher-Android/blob/9f69371cea4beb6124c66b1ca4abe12310291300/README.md",
+      "reason": "README 要求已拥有 Google Play 购买的 Minecraft Bedrock，并说明它用于管理游戏版本、世界和模组；用途较专门，本期优先选更通用的数据工具。"
+    }
+  ],
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "Aidoku/Aidoku",
+      "repo_id": "R_kgDOGnQfvg",
+      "url": "https://github.com/Aidoku/Aidoku",
+      "weekly_stars": 49,
+      "total_stars": 4842,
+      "forks": 348,
+      "language": "Swift",
+      "license": "GPL-3.0",
+      "last_push_at": "2026-11-30T19:57:54Z",
+      "source_revision": "40e3311a597e2debfb1b530da63b883248a68a04",
+      "evidence_url": "https://github.com/Aidoku/Aidoku/blob/40e3311a597e2debfb1b530da63b883248a68a04/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/swift?since=weekly",
+          "rank": 15,
+          "captured_at": "2026-12-03T09:51:18.185215+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "在 Apple 设备上阅读本地漫画文件，也可连接 Komga、Kavita 等自建阅读服务。",
+      "fit_short": "管理本地漫画或自建漫画库",
+      "project_fit": "适合已有合法 CBZ 漫画文件，或使用 Komga、Kavita、Suwayomi 等自建服务的 iOS、iPadOS 与 macOS 用户。",
+      "example": "把自己合法持有的一本 CBZ 文件导入测试书架，确认本地浏览和阅读体验；先不添加外部内容源。",
+      "difficulty": "中",
+      "cost": "代码采用 GPL-3.0；README 未列软件使用费。贡献者需签署 CLA；将应用经 TestFlight 或 App Store 分发，其他发布者还需取得额外授权，代码许可证与应用分发条件要分开看。",
+      "caution": "README 标注项目仍处于 beta 阶段。外部内容源和下载涉及内容版权与来源许可，应只使用有权访问的内容；不要把“代码开源”理解成漫画内容也可自由使用。",
+      "first_step": "先用一份自己合法持有的 CBZ 文件试读，再查看官方安装说明和 CLA，确认设备及分发方式适合后再考虑连接自建服务。",
+      "diagram_title": "把自有漫画文件放进阅读书架",
+      "diagram_steps": [
+        "自有 CBZ 文件或自建书库",
+        "应用读取目录并整理书架",
+        "得到可浏览的漫画页面"
+      ]
+    },
+    {
+      "rank": 2,
+      "repo": "SeleniumHQ/selenium",
+      "repo_id": "MDEwOlJlcG9zaXRvcnk3NjEzMjU3",
+      "url": "https://github.com/SeleniumHQ/selenium",
+      "weekly_stars": 22,
+      "total_stars": 34620,
+      "forks": 8737,
+      "language": "Java",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-12-03T00:50:16Z",
+      "source_revision": "ae692508b9d34b90d2a5005b015af0ee87f4ea0f",
+      "evidence_url": "https://github.com/SeleniumHQ/selenium/blob/ae692508b9d34b90d2a5005b015af0ee87f4ea0f/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/java?since=weekly",
+          "rank": 4,
+          "captured_at": "2026-12-03T09:51:19.890459+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "用代码驱动浏览器，自动重复操作并检查网页是否按预期工作。",
+      "fit_short": "自动检查网页表单和用户操作流程",
+      "project_fit": "适合需要反复验证网页表单、登录流程或跨浏览器表现的开发和测试团队。",
+      "example": "在自有测试站打开注册页，填写测试账号，提交后检查是否出现确认提示。",
+      "difficulty": "中",
+      "cost": "项目采用 Apache-2.0 许可证，核心工具开源。运行测试需要编程环境和浏览器；使用云端浏览器或持续集成机器时，可能产生相应资源费用。",
+      "caution": "网页改版、网络延迟和等待条件会让自动化测试不稳定；只对自己或已获授权的网站运行，测试结果也要结合人工检查。",
+      "first_step": "从官方用户手册选一个本地示例页，只写一个“打开页面并检查标题”的测试，再逐步加入表单操作。",
+      "diagram_title": "让浏览器重复执行网页检查",
+      "diagram_steps": [
+        "测试网址与预设操作",
+        "驱动浏览器点击并检查页面",
+        "得到通过或失败的测试结果"
+      ]
+    },
+    {
+      "rank": 3,
+      "repo": "apache/nifi",
+      "repo_id": "MDEwOlJlcG9zaXRvcnkyNzkxMTA4OA==",
+      "url": "https://github.com/apache/nifi",
+      "weekly_stars": 18,
+      "total_stars": 6354,
+      "forks": 3011,
+      "language": "Java",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-12-02T10:29:46Z",
+      "source_revision": "6a96a2ea2604a8d5270407274cdcf0c7ae64f4fe",
+      "evidence_url": "https://github.com/apache/nifi/blob/6a96a2ea2604a8d5270407274cdcf0c7ae64f4fe/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/java?since=weekly",
+          "rank": 10,
+          "captured_at": "2026-12-03T09:51:19.890459+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "用可视化流程连接数据来源、处理步骤和输出位置，并记录数据经过的路径。",
+      "fit_short": "串联文件、消息和数据处理步骤",
+      "project_fit": "适合需要把数据从一个系统传到另一个系统，并希望查看、重试和追踪处理过程的场景。",
+      "example": "把测试目录中的 CSV 逐行检查必填字段，合格记录写到一个输出目录，不合格记录写到隔离目录。",
+      "difficulty": "中",
+      "cost": "采用 Apache-2.0 许可证。软件开源；运行需要 Java 21 和计算、存储资源，部署规模越大，主机费用通常越高。",
+      "caution": "它会实际搬运和处理数据。正式接入前要检查访问权限、加密、失败重试和重复数据处理；测试时使用虚构或脱敏样例。",
+      "first_step": "在本地测试环境连接两个空目录，用少量样例文件搭建一条读取、检查、分流流程，确认每一步的结果和日志。",
+      "diagram_title": "把输入数据沿流程送到对应输出",
+      "diagram_steps": [
+        "目录中的样例 CSV 文件",
+        "流程逐行检查并分到不同路径",
+        "得到合格与待处理文件"
+      ]
+    },
+    {
+      "rank": 4,
+      "repo": "apache/iceberg",
+      "repo_id": "MDEwOlJlcG9zaXRvcnkxNTgyNTY0Nzk=",
+      "url": "https://github.com/apache/iceberg",
+      "weekly_stars": 9,
+      "total_stars": 9463,
+      "forks": 3724,
+      "language": "Java",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-12-02T21:46:08Z",
+      "source_revision": "06f1574471c4603443a67f78af72e4e1d0aeacea",
+      "evidence_url": "https://github.com/apache/iceberg/blob/06f1574471c4603443a67f78af72e4e1d0aeacea/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/java?since=weekly",
+          "rank": 17,
+          "captured_at": "2026-12-03T09:51:19.890459+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "为数据湖里的大型分析表提供统一格式，让兼容的查询引擎共同读取和更新。",
+      "fit_short": "让多个分析引擎读写同一批大表",
+      "project_fit": "适合已在使用 Spark、Trino、Flink 等计算引擎，并需要管理对象存储中分析表的团队。",
+      "example": "把网站点击事件按日期写入 Iceberg 表，再让兼容的 Spark 或 Trino 作业读取并汇总。",
+      "difficulty": "高",
+      "cost": "采用 Apache-2.0 许可证。Iceberg 库开源，但还需要兼容的计算引擎和表存储环境；计算、对象存储及运维资源可能产生费用。",
+      "caution": "Iceberg 是表格式与相关库，不是独立数据库或查询引擎。要确认计算引擎、目录服务与 Iceberg 版本兼容，也要验证表结构和分区设计。",
+      "first_step": "先选团队已有的一种兼容引擎，按官方快速入门创建一张小型测试表，分别验证写入和读取结果。",
+      "diagram_title": "让兼容引擎共同读写数据湖表",
+      "diagram_steps": [
+        "对象存储中的分析数据",
+        "Iceberg 管理表结构与版本信息",
+        "兼容引擎读取或更新数据表"
+      ]
+    },
+    {
+      "rank": 5,
+      "repo": "apache/zookeeper",
+      "repo_id": "MDEwOlJlcG9zaXRvcnkxNjA5OTk=",
+      "url": "https://github.com/apache/zookeeper",
+      "weekly_stars": 6,
+      "total_stars": 12838,
+      "forks": 7329,
+      "language": "Java",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-11-25T15:41:32Z",
+      "source_revision": "2b86687b0b11b8e38e6dbbd3a031b894d4ff5d84",
+      "evidence_url": "https://github.com/apache/zookeeper/blob/2b86687b0b11b8e38e6dbbd3a031b894d4ff5d84/zookeeper-website/app/pages/_docs/docs/_mdx/developer/programmers-guide/index.mdx",
+      "sources": [
+        {
+          "url": "https://github.com/trending/java?since=weekly",
+          "rank": 14,
+          "captured_at": "2026-12-03T09:51:19.890459+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "为分布式程序提供协调服务，帮助多台机器共享少量状态并感知变化。",
+      "fit_short": "分布式服务需要共享协调状态",
+      "project_fit": "适合开发分布式系统、需要处理节点发现、配置同步或任务协调的工程团队，不适合普通应用当作通用数据库。",
+      "example": "在本地多进程演示中，一个进程更新服务节点状态，另一个客户端监听变化并及时刷新本地状态。",
+      "difficulty": "高",
+      "cost": "采用 Apache-2.0 许可证。软件开源；实际使用需要运行 ZooKeeper 服务，并为生产集群准备稳定的服务器与网络，部署成本取决于规模。",
+      "caution": "它是分布式协调基础设施，需要理解会话、数据节点、权限和集群可用性；不应存放大量业务数据，也不应在没有冗余与权限设置时直接用于生产。",
+      "first_step": "先阅读固定版本的官方编程指南，在隔离环境运行单节点示例，练习创建一个临时节点并观察监听通知。",
+      "diagram_title": "让分布式客户端同步感知状态变化",
+      "diagram_steps": [
+        "服务节点的少量共享状态",
+        "ZooKeeper 保存状态并发送通知",
+        "客户端看到变化后更新本地状态"
+      ]
+    }
+  ]
+}
