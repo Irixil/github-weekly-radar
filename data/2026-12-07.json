@@ -1,0 +1,230 @@
+{
+  "schema_version": 3,
+  "issue_date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "candidate_count": 116,
+  "eligible_count": 96,
+  "history_count": 244,
+  "unseen_count": 64,
+  "source_urls": [
+    "https://github.com/trending?since=weekly",
+    "https://github.com/trending/python?since=weekly",
+    "https://github.com/trending/typescript?since=weekly",
+    "https://github.com/trending/javascript?since=weekly",
+    "https://github.com/trending/go?since=weekly",
+    "https://github.com/trending/rust?since=weekly",
+    "https://github.com/trending/swift?since=weekly",
+    "https://github.com/trending/dart?since=weekly",
+    "https://github.com/trending/java?since=weekly"
+  ],
+  "editor_note": "本期从工作区整理、Go 生态索引、本地模型推理、Lean 数学形式化到网页 3D 展示，介绍五种用途。热度按滚动周新增 Star 排序。候选池中一些高热项目以跨站媒体下载或隐藏浏览器自动化特征为主，暂不纳入本期通用推荐；用途说明来自固定版本的公开 README，本期未实际安装或运行。",
+  "exclusions": [
+    {
+      "repo": "XiaoYouChR/Ghost-Downloader-3",
+      "source_url": "https://github.com/trending/python?since=weekly",
+      "reason": "README 主打跨站视频与媒体下载，并强调规避反爬检测；授权与站点条款需要逐项核验，暂不作通用推荐。"
+    },
+    {
+      "repo": "Xanerix/guoapp",
+      "source_url": "https://github.com/trending/dart?since=weekly",
+      "reason": "README 描述聚合多个影视来源的播放应用，来源内容授权和地区可用性无法从项目文档确认，暂不推荐。"
+    },
+    {
+      "repo": "CloakHQ/CloakBrowser",
+      "source_url": "https://github.com/trending/python?since=weekly",
+      "reason": "项目定位涉及隐藏自动化浏览器特征；使用边界需要进一步核验，暂不作通用推荐。"
+    },
+    {
+      "repo": "grapedjuice/ytm-rs",
+      "source_url": "https://github.com/trending/rust?since=weekly",
+      "reason": "README 包含从第三方音乐平台下载音频的功能；内容权利和平台条款需逐项核验，暂不推荐。"
+    }
+  ],
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "RinDig/icm-architect",
+      "repo_id": "R_kgDOTcgS0w",
+      "url": "https://github.com/RinDig/icm-architect",
+      "weekly_stars": 4453,
+      "total_stars": 7396,
+      "forks": 646,
+      "language": "Python",
+      "license": "MIT",
+      "last_push_at": "2026-10-24T02:19:43Z",
+      "source_revision": "8bc2f5610d3843b3ffa31a142effe6b6337fef3c",
+      "evidence_url": "https://github.com/RinDig/icm-architect/blob/8bc2f5610d3843b3ffa31a142effe6b6337fef3c/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 13,
+          "captured_at": "2026-12-07T10:21:17.192757+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "difficulty": "低",
+      "summary": "把一个流程或文件夹整理成有步骤、有入口、便于 AI 助手接手的工作区。",
+      "fit_short": "适合把复杂工作拆成有顺序的步骤，并希望每步留下可检查文件的情况。",
+      "project_fit": "适合把复杂工作拆成有顺序的步骤，并希望每步留下可检查文件的情况。",
+      "example": "把发布前检查分成准备资料、逐项核对、人工确认、发布记录四个目录，让下一步读取上一步产物。",
+      "cost": "MIT 开源，内容是普通文件和 Skill 说明；需要能读取工作区文件的 AI 助手。收费模型费用按服务商规则计算。",
+      "caution": "迁移模式会审查并移动现有文件；先在副本查看迁移建议。不同助手读取入口文件的方式可能不同。",
+      "first_step": "先用一个空白副本搭三步流程，检查新会话能否只靠文件找到当前状态。",
+      "diagram_title": "从描述生成可检查的工作区",
+      "diagram_steps": [
+        "流程目标与现有文件",
+        "按顺序拆成目录、说明和检查点",
+        "得到可逐步接手的工作区"
+      ]
+    },
+    {
+      "rank": 2,
+      "repo": "avelino/awesome-go",
+      "repo_id": "MDEwOlJlcG9zaXRvcnkyMTU0MDc1OQ==",
+      "url": "https://github.com/avelino/awesome-go",
+      "weekly_stars": 1306,
+      "total_stars": 197944,
+      "forks": 13830,
+      "language": "Go",
+      "license": "MIT",
+      "last_push_at": "2026-12-06T11:36:28Z",
+      "source_revision": "55112b70a7c07ee7b348b57efadbe849af50abfb",
+      "evidence_url": "https://github.com/avelino/awesome-go/blob/55112b70a7c07ee7b348b57efadbe849af50abfb/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/go?since=weekly",
+          "rank": 7,
+          "captured_at": "2026-12-07T10:21:17.838791+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "difficulty": "低",
+      "summary": "收集 Go 语言常用框架、库和开发工具，并按用途分类，方便查找候选。",
+      "fit_short": "适合开发 Go 服务或工具时，先比较某一类库的选择。",
+      "project_fit": "适合开发 Go 服务或工具时，先比较某一类库的选择。",
+      "example": "做 HTTP 接口时先看路由器分类，挑几个候选，再回到各项目文档核对功能、维护状态和许可证。",
+      "cost": "MIT 开源清单，可免费浏览；清单里的第三方项目各有自己的许可证和维护状态。",
+      "caution": "它是目录，不是质量背书；条目、兼容版本和许可证可能变化，采用前要回到对应项目核实。",
+      "first_step": "只查一个具体需求，例如 HTTP 路由，记录候选的最近更新、Go 版本要求和许可证。",
+      "diagram_title": "按主题查找 Go 项目",
+      "diagram_steps": [
+        "要解决的 Go 开发问题",
+        "按主题浏览精选条目",
+        "得到可继续核验的候选"
+      ]
+    },
+    {
+      "rank": 3,
+      "repo": "magnitudedev/magnitude",
+      "repo_id": "R_kgDOS4cbDA",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "weekly_stars": 1004,
+      "total_stars": 10696,
+      "forks": 797,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-12-07T01:18:54Z",
+      "source_revision": "05d65669d753d9e2a318a7e57c3b979d307d6f11",
+      "evidence_url": "https://github.com/magnitudedev/magnitude/blob/05d65669d753d9e2a318a7e57c3b979d307d6f11/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/rust?since=weekly",
+          "rank": 1,
+          "captured_at": "2026-12-07T10:21:24.162399+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "difficulty": "中",
+      "summary": "在本机把开源模型分配到显卡、内存和硬盘运行，并提供与 AI 助手连接的入口。",
+      "fit_short": "适合想在本机运行开放权重模型、减少按次 API 调用的情况。",
+      "project_fit": "适合想在本机运行开放权重模型、减少按次 API 调用的情况。",
+      "example": "先选一个小型支持模型，用它在本机启动，再通过兼容接口让测试助手发出简单请求。",
+      "cost": "仓库采用 Apache-2.0；README 称本地运行不收 token 费用。仍需下载模型并占用本机显存、内存、硬盘与电力；模型许可需另查。",
+      "caution": "可用模型和速度受设备影响；先确认模型许可与硬件需求。隐私描述来自 README，未由本期实测。",
+      "first_step": "从 README 硬件说明选一个小模型，在不连接真实项目数据的本机环境试运行。",
+      "diagram_title": "把开放模型放到本机运行",
+      "diagram_steps": [
+        "模型文件与本机硬件",
+        "按硬件分配显存、内存和硬盘",
+        "得到本地推理接口"
+      ]
+    },
+    {
+      "rank": 4,
+      "repo": "anthropics/formal-math",
+      "repo_id": "R_kgDOTwlHxw",
+      "url": "https://github.com/anthropics/formal-math",
+      "weekly_stars": 949,
+      "total_stars": 2138,
+      "forks": 274,
+      "language": "Lean",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-12-02T18:17:04Z",
+      "source_revision": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+      "evidence_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 1,
+          "captured_at": "2026-12-07T10:21:17.158442+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "difficulty": "高",
+      "summary": "整理 Lean 4 的数学形式化项目，让 Lean 检查证明代码是否符合写出的定理。",
+      "fit_short": "适合学习形式化证明，或查看数学主张怎样转成机器可检查的代码。",
+      "project_fit": "适合学习形式化证明，或查看数学主张怎样转成机器可检查的代码。",
+      "example": "打开一个子项目，读题目与 Lean 证明文件，再按该目录固定的 Lean/Mathlib 版本尝试构建。",
+      "cost": "仓库标注 Apache-2.0；README 提醒各子项目可能有额外 NOTICE。需要 Lean 4 和对应工具链。",
+      "caution": "形式化代码和数学陈述要逐项对应；不要把一个子目录的检查状态推广到整仓库。",
+      "first_step": "选一个子目录，对照 README、Challenge 与 Solution，再看它固定的 lean-toolchain。",
+      "diagram_title": "查看机器可检查的数学证明",
+      "diagram_steps": [
+        "定理陈述与 Lean 证明文件",
+        "按固定 Lean 工具链检查代码",
+        "得到机器可检查的证明项目"
+      ]
+    },
+    {
+      "rank": 5,
+      "repo": "mrdoob/three.js",
+      "repo_id": "MDEwOlJlcG9zaXRvcnk1NzYyMDE=",
+      "url": "https://github.com/mrdoob/three.js",
+      "weekly_stars": 780,
+      "total_stars": 120518,
+      "forks": 37180,
+      "language": "JavaScript",
+      "license": "MIT",
+      "last_push_at": "2026-12-06T20:40:56Z",
+      "source_revision": "0f9ea4b144ce62dc49cc1a5be9e97f5b4d5af3d5",
+      "evidence_url": "https://github.com/mrdoob/three.js/blob/0f9ea4b144ce62dc49cc1a5be9e97f5b4d5af3d5/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/javascript?since=weekly",
+          "rank": 4,
+          "captured_at": "2026-12-07T10:21:15.469956+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "difficulty": "中",
+      "summary": "用 JavaScript 在网页里创建并显示三维场景，支持 WebGL 与 WebGPU 渲染器。",
+      "fit_short": "适合在网页中制作三维演示、产品预览或交互式可视化。",
+      "project_fit": "适合在网页中制作三维演示、产品预览或交互式可视化。",
+      "example": "创建场景、相机和一个立方体，再用 WebGLRenderer 把动画画到网页画布中。",
+      "cost": "MIT 开源库；基本示例只需浏览器和 JavaScript 环境，部署或托管成本视场景而定。",
+      "caution": "渲染能力取决于浏览器、显卡和设备；复杂场景要关注模型体积、帧率及无障碍替代内容。",
+      "first_step": "照 README 的立方体示例创建静态场景，确认目标浏览器支持后再加交互。",
+      "diagram_title": "在网页中绘制三维场景",
+      "diagram_steps": [
+        "三维物体、材质与相机",
+        "选择渲染器并逐帧绘制场景",
+        "得到网页中的交互画面"
+      ]
+    }
+  ]
+}
