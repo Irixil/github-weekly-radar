@@ -1,0 +1,229 @@
+{
+  "issue_date": "2026-12-21",
+  "candidate_count": 128,
+  "eligible_count": 106,
+  "history_count": 249,
+  "unseen_count": 89,
+  "source_urls": [
+    "https://github.com/trending?since=weekly",
+    "https://github.com/trending/python?since=weekly",
+    "https://github.com/trending/typescript?since=weekly",
+    "https://github.com/trending/javascript?since=weekly",
+    "https://github.com/trending/go?since=weekly",
+    "https://github.com/trending/rust?since=weekly",
+    "https://github.com/trending/swift?since=weekly",
+    "https://github.com/trending/dart?since=weekly",
+    "https://github.com/trending/java?since=weekly"
+  ],
+  "schema_version": 3,
+  "timezone": "Asia/Shanghai",
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "Ray-lea/Argus",
+      "repo_id": "R_kgDOVF-Ymw",
+      "url": "https://github.com/Ray-lea/Argus",
+      "weekly_stars": 11319,
+      "total_stars": 29402,
+      "forks": 976,
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "last_push_at": "2026-12-21T02:30:16Z",
+      "source_revision": "4c04fbac76078f5aa40b92ad9d5dd6f475fa937b",
+      "evidence_url": "https://github.com/Ray-lea/Argus/blob/4c04fbac76078f5aa40b92ad9d5dd6f475fa937b/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 5,
+          "captured_at": "2026-12-21T10:40:03.886903+08:00"
+        },
+        {
+          "url": "https://github.com/trending/rust?since=weekly",
+          "rank": 1,
+          "captured_at": "2026-12-21T10:40:07.247677+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "Windows 任务管理工具，集中显示进程、硬件负载和历史资源占用。",
+      "fit_short": "适合排查电脑卡顿、查找占用文件或观察端口连接。",
+      "project_fit": "适合排查电脑卡顿、查找占用文件或观察端口连接。",
+      "example": "电脑变慢时，先看性能曲线，再回溯当时占用 CPU 较高的进程。",
+      "difficulty": "低",
+      "cost": "AGPL-3.0，Windows 10 22H2 及以上，需支持 DirectX 11。部分功能可能需要额外权限。",
+      "caution": "结束进程或调整服务会影响正在运行的程序。先只查看数据，确认进程用途后再操作。",
+      "first_step": "打开性能页观察一段时间，再到进程页按 CPU 排序。",
+      "diagram_title": "从资源数据找进程线索",
+      "diagram_steps": [
+        "系统进程和资源数据",
+        "按进程汇总并绘制曲线",
+        "看到占用与历史记录"
+      ]
+    },
+    {
+      "rank": 2,
+      "repo": "twobirdsfly/Hentai-Park",
+      "repo_id": "R_kgDOVEZ_Yw",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "weekly_stars": 10070,
+      "total_stars": 21453,
+      "forks": 2150,
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "last_push_at": "2026-12-20T03:48:20Z",
+      "source_revision": "25b6ab270feee4a5127b86b21c7a4b89e59355ce",
+      "evidence_url": "https://github.com/twobirdsfly/Hentai-Park/blob/25b6ab270feee4a5127b86b21c7a4b89e59355ce/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 4,
+          "captured_at": "2026-12-21T10:40:03.886903+08:00"
+        },
+        {
+          "url": "https://github.com/trending/typescript?since=weekly",
+          "rank": 1,
+          "captured_at": "2026-12-21T10:40:04.027212+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "聚合第三方成人内容站点的检索、阅读与收藏功能，仅供符合当地法律的成年人使用。",
+      "fit_short": "适合了解多站点内容客户端如何整理搜索和阅读进度的成年人。",
+      "project_fit": "适合了解多站点内容客户端如何整理搜索和阅读进度的成年人。",
+      "example": "在获准使用的站点中搜索作品，把条目加入收藏并记录阅读进度。",
+      "difficulty": "中",
+      "cost": "AGPL-3.0，Android 7 及以上为主要支持平台；其他平台部分仍在验证。第三方服务可能另行收费。",
+      "caution": "内容限成年人，需核对当地法律、站点条款与内容授权。对话功能可能向所选 AI 服务发送消息和设定。",
+      "first_step": "先阅读站点与隐私说明，使用获准访问的公开示例查看收藏流程。",
+      "diagram_title": "把站点条目整理为书架",
+      "diagram_steps": [
+        "站点搜索词或作品链接",
+        "查询站点并整理条目",
+        "得到可收藏的阅读列表"
+      ]
+    },
+    {
+      "rank": 3,
+      "repo": "BitterSecurity/Decepticon",
+      "repo_id": "R_kgDOO3L3cg",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "weekly_stars": 9491,
+      "total_stars": 21175,
+      "forks": 3561,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-12-21T02:39:32Z",
+      "source_revision": "24cbd5a079090116db4dbece4c9c3c8cbda927b9",
+      "evidence_url": "https://github.com/BitterSecurity/Decepticon/blob/24cbd5a079090116db4dbece4c9c3c8cbda927b9/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 1,
+          "captured_at": "2026-12-21T10:40:03.886903+08:00"
+        },
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 1,
+          "captured_at": "2026-12-21T10:40:03.919583+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "面向授权安全评估的代理工具，组织测试任务、隔离运行环境和结果记录。",
+      "fit_short": "适合有安全测试资质、需要在隔离环境管理评估流程的团队。",
+      "project_fit": "适合有安全测试资质、需要在隔离环境管理评估流程的团队。",
+      "example": "在获准的测试环境中整理评估范围，把发现交给安全人员审核。",
+      "difficulty": "高",
+      "cost": "Apache-2.0；项目提供命令行与 Docker Compose 环境。模型服务和运行资源可能收费。",
+      "caution": "只能在明确授权的范围内使用。工具具有主动安全测试能力，须隔离环境并限制权限。",
+      "first_step": "先阅读架构和授权说明，确认测试范围与隔离条件，再由安全人员评估。",
+      "diagram_title": "整理授权安全评估流程",
+      "diagram_steps": [
+        "获准的测试范围",
+        "隔离环境组织评估任务",
+        "得到供人工审核的记录"
+      ]
+    },
+    {
+      "rank": 4,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "repo_id": "R_kgDOQM0_hQ",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "weekly_stars": 4495,
+      "total_stars": 74486,
+      "forks": 7214,
+      "language": "HTML",
+      "license": "MIT",
+      "last_push_at": "2026-12-20T06:32:49Z",
+      "source_revision": "f90361020893b281922f79a616341e61b5a95a04",
+      "evidence_url": "https://github.com/shanraisshan/claude-code-best-practice/blob/f90361020893b281922f79a616341e61b5a95a04/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 3,
+          "captured_at": "2026-12-21T10:40:03.886903+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "整理 Claude Code 的功能说明、配置示例和开发工作流，方便查找相关用法。",
+      "fit_short": "适合维护编程助手配置、查找规则和技能组织方式的开发者。",
+      "project_fit": "适合维护编程助手配置、查找规则和技能组织方式的开发者。",
+      "example": "要给代码审查配置规则时，先读规则索引和示例，再对照官方文档调整。",
+      "difficulty": "低",
+      "cost": "MIT 开源资料可浏览；实际使用 Claude Code 的费用取决于所选服务和账户。",
+      "caution": "这是社区整理，功能与配置可能随版本变化。执行示例前核对官方文档和权限。",
+      "first_step": "只选一项配置主题，阅读对应示例并对照官方说明。",
+      "diagram_title": "从索引找配置参考",
+      "diagram_steps": [
+        "想了解的功能主题",
+        "查找分类和配置示例",
+        "得到可核对的参考说明"
+      ]
+    },
+    {
+      "rank": 5,
+      "repo": "Leonxlnx/cinetic",
+      "repo_id": "R_kgDOUxXGPw",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "weekly_stars": 4287,
+      "total_stars": 7070,
+      "forks": 462,
+      "language": "TypeScript",
+      "license": "MIT",
+      "last_push_at": "2026-12-19T21:40:49Z",
+      "source_revision": "3f7836b6b7b49f09c4b9768d8930b1ca8004164b",
+      "evidence_url": "https://github.com/Leonxlnx/cinetic/blob/3f7836b6b7b49f09c4b9768d8930b1ca8004164b/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 6,
+          "captured_at": "2026-12-21T10:40:03.886903+08:00"
+        },
+        {
+          "url": "https://github.com/trending/typescript?since=weekly",
+          "rank": 2,
+          "captured_at": "2026-12-21T10:40:04.027212+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "给编程助手提供动态图文制作说明，配合 Studio 整理脚本、动画和导出代码。",
+      "fit_short": "适合制作产品演示、功能更新视频或简短讲解动画。",
+      "project_fit": "适合制作产品演示、功能更新视频或简短讲解动画。",
+      "example": "为一个按钮制作功能演示，先写画面顺序，再用素材和代码生成可修改的动画。",
+      "difficulty": "中",
+      "cost": "MIT 技能包；本地渲染需要 Python、FFmpeg 等工具，编程助手和第三方音频可能有费用或许可要求。",
+      "caution": "素材和音乐需要单独确认授权；导出效果取决于渲染环境，发布前人工检查。",
+      "first_step": "先阅读示例剪辑，用自制图形写一个几秒的演示脚本。",
+      "diagram_title": "从简报制作动画",
+      "diagram_steps": [
+        "演示简报与自有素材",
+        "编排画面并生成动画代码",
+        "得到可修改的影片工程"
+      ]
+    }
+  ],
+  "editor_note": "本期涵盖电脑资源观察、内容客户端、安全评估、编程助手配置与动画制作。热度为滚动一周新增 Star，用途来自公开文档，本期未安装或运行这些项目。",
+  "exclusions": []
+}
