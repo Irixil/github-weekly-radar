@@ -1,0 +1,214 @@
+{
+  "issue_date": "2026-12-22",
+  "source_urls": [
+    "https://github.com/trending?since=weekly",
+    "https://github.com/trending/python?since=weekly",
+    "https://github.com/trending/typescript?since=weekly",
+    "https://github.com/trending/javascript?since=weekly",
+    "https://github.com/trending/go?since=weekly",
+    "https://github.com/trending/rust?since=weekly",
+    "https://github.com/trending/swift?since=weekly",
+    "https://github.com/trending/dart?since=weekly",
+    "https://github.com/trending/java?since=weekly"
+  ],
+  "candidate_count": 130,
+  "eligible_count": 113,
+  "history_count": 254,
+  "unseen_count": 91,
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "google-research/harness2",
+      "repo_id": "R_kgDOU-uhKw",
+      "url": "https://github.com/google-research/harness2",
+      "weekly_stars": 2940,
+      "total_stars": 31780,
+      "forks": 3149,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-11-02T02:17:27Z",
+      "source_revision": "6868817518876de8fd170c6a8354daca273b6191",
+      "evidence_url": "https://github.com/google-research/harness2/blob/6868817518876de8fd170c6a8354daca273b6191/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 16,
+          "captured_at": "2026-12-22T09:04:29.116966+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "为 AI 助手的工具、提示和记忆等工作配置提供递归改进框架。",
+      "fit_short": "适合研究助手如何根据任务执行记录调整工作配置。",
+      "project_fit": "适合研究助手如何根据任务执行记录调整工作配置。",
+      "example": "在一个固定任务上比较两种工具说明，记录行为差异，再评估是否保留调整。",
+      "difficulty": "高",
+      "cost": "Apache-2.0，需 Python 环境及所选模型服务；模型调用和评测资源可能收费。",
+      "caution": "项目包含研究实验，效果需要独立评估。限制工具权限，使用不含敏感信息的测试任务。",
+      "first_step": "先阅读 README 和评测指南，选一个小任务定义人工检查标准。",
+      "diagram_title": "比较助手工作配置",
+      "diagram_steps": [
+        "任务与现有工具说明",
+        "提出调整并比较执行行为",
+        "得到供审核的配置改进"
+      ]
+    },
+    {
+      "rank": 2,
+      "repo": "tt-a1i/archify",
+      "repo_id": "R_kgDOSDCHbQ",
+      "url": "https://github.com/tt-a1i/archify",
+      "weekly_stars": 2832,
+      "total_stars": 113031,
+      "forks": 7776,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-12-21T05:20:11Z",
+      "source_revision": "35b223035dc0f99287838ed3d51f9ac373877ffe",
+      "evidence_url": "https://github.com/tt-a1i/archify/blob/35b223035dc0f99287838ed3d51f9ac373877ffe/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/javascript?since=weekly",
+          "rank": 12,
+          "captured_at": "2026-12-22T09:04:28.943562+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "把文档、想法或代码库整理成可交互的 HTML 图解。",
+      "fit_short": "适合需要讲清系统结构、流程或学习路线的情况。",
+      "project_fit": "适合需要讲清系统结构、流程或学习路线的情况。",
+      "example": "把订单流程交给助手，生成可展开各步骤的独立网页，人工核对节点。",
+      "difficulty": "中",
+      "cost": "Apache-2.0；需要支持技能的助手。模型与第三方服务可能收费。",
+      "caution": "图解可能遗漏边界，核对原文和节点关系。导出功能依赖所选环境。",
+      "first_step": "先用一段公开流程生成小图，核对每条连接。",
+      "diagram_title": "从文档生成交互图",
+      "diagram_steps": [
+        "公开文档或流程描述",
+        "整理节点并生成 HTML",
+        "得到可浏览的交互图"
+      ]
+    },
+    {
+      "rank": 3,
+      "repo": "danieldaeschle/rusty-teams",
+      "repo_id": "R_kgDOU_xUfg",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "weekly_stars": 2750,
+      "total_stars": 3653,
+      "forks": 392,
+      "language": "Rust",
+      "license": "MIT",
+      "last_push_at": "2026-12-22T00:57:17Z",
+      "source_revision": "e528b6902e814d3a4fbf4a314d5f15b8b5e7b9cb",
+      "evidence_url": "https://github.com/danieldaeschle/rusty-teams/blob/e528b6902e814d3a4fbf4a314d5f15b8b5e7b9cb/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/rust?since=weekly",
+          "rank": 8,
+          "captured_at": "2026-12-22T09:04:30.681151+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "用 Rust 编写的非官方 Teams 桌面客户端，提供跨平台聊天入口。",
+      "fit_short": "适合希望评估 Teams 桌面使用体验的技术用户。",
+      "project_fit": "适合希望评估 Teams 桌面使用体验的技术用户。",
+      "example": "先在测试账户中查看聊天列表和消息显示，比较组织要求。",
+      "difficulty": "中",
+      "cost": "MIT，支持 Windows、Linux 和 macOS；需要可用的 Teams 账户及组织许可。",
+      "caution": "项目与 Microsoft 无关联，网页接口变化可能影响使用。先核对组织政策与登录数据处理方式。",
+      "first_step": "阅读平台支持和登录说明，确认组织允许第三方客户端。",
+      "diagram_title": "在桌面查看团队消息",
+      "diagram_steps": [
+        "账户与团队消息",
+        "客户端通过网页接口获取",
+        "得到桌面聊天界面"
+      ]
+    },
+    {
+      "rank": 4,
+      "repo": "google-gemini/gemini-skills",
+      "repo_id": "R_kgDORJyZjA",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "weekly_stars": 2247,
+      "total_stars": 7616,
+      "forks": 752,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-12-18T16:38:38Z",
+      "source_revision": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+      "evidence_url": "https://github.com/google-gemini/gemini-skills/blob/f4f25e3c8b55af599231b0a00f97dfd56d031cb2/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 7,
+          "captured_at": "2026-12-22T09:04:27.983270+08:00"
+        },
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 2,
+          "captured_at": "2026-12-22T09:04:29.116966+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "为 AI 编程助手提供 Gemini API 和 SDK 的开发技能说明。",
+      "fit_short": "适合编写调用 Gemini API 的应用时查阅配置与接口用法。",
+      "project_fit": "适合编写调用 Gemini API 的应用时查阅配置与接口用法。",
+      "example": "让助手参考技能说明起草一个文本生成调用，再对照官方 SDK 文档审查。",
+      "difficulty": "低",
+      "cost": "Apache-2.0，技能说明可免费阅读；实际 API 使用可能收费，查看服务商额度。",
+      "caution": "接口与 SDK 版本会变化，代码需核对。使用 API 前确认数据和费用规则。",
+      "first_step": "先读 Gemini API 技能，选择一个最小调用示例做代码审查。",
+      "diagram_title": "给助手补充 API 说明",
+      "diagram_steps": [
+        "Gemini 开发需求",
+        "读取技能与 SDK 说明",
+        "得到待审查的调用代码"
+      ]
+    },
+    {
+      "rank": 5,
+      "repo": "clash-verge-rev/clash-verge-rev",
+      "repo_id": "R_kgDOKwVKzA",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "weekly_stars": 2193,
+      "total_stars": 166519,
+      "forks": 11901,
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "last_push_at": "2026-12-22T00:27:53Z",
+      "source_revision": "d0d4d1ed345f2bfc874fd569a06e7cf1ed45cf6a",
+      "evidence_url": "https://github.com/clash-verge-rev/clash-verge-rev/blob/d0d4d1ed345f2bfc874fd569a06e7cf1ed45cf6a/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/rust?since=weekly",
+          "rank": 6,
+          "captured_at": "2026-12-22T09:04:30.681151+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "为 Clash Meta 提供图形界面，管理代理配置与连接状态。",
+      "fit_short": "适合需要查看和切换获准使用的网络代理配置的情况。",
+      "project_fit": "适合需要查看和切换获准使用的网络代理配置的情况。",
+      "example": "在测试网络导入获准的配置，在界面查看连接状态并核对规则。",
+      "difficulty": "中",
+      "cost": "GPL-3.0，支持 Windows、Linux 和 macOS；代理服务费用由服务提供方决定。",
+      "caution": "配置可能包含凭证或服务器地址，分享前检查。遵守组织网络规则。",
+      "first_step": "先阅读文档，使用不含私密凭证的测试配置查看界面。",
+      "diagram_title": "查看代理连接状态",
+      "diagram_steps": [
+        "获准使用的代理配置",
+        "加载配置并显示连接状态",
+        "得到可查看的连接面板"
+      ]
+    }
+  ],
+  "schema_version": 3,
+  "timezone": "Asia/Shanghai",
+  "editor_note": "本期涵盖助手工作配置、交互图解、桌面协作、API 开发说明和网络配置界面。热度为滚动一周新增 Star。说明来自公开文档，未安装或运行这些项目。",
+  "exclusions": []
+}
