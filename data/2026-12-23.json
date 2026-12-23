@@ -1,0 +1,219 @@
+{
+  "issue_date": "2026-12-23",
+  "source_urls": [
+    "https://github.com/trending?since=weekly",
+    "https://github.com/trending/python?since=weekly",
+    "https://github.com/trending/typescript?since=weekly",
+    "https://github.com/trending/javascript?since=weekly",
+    "https://github.com/trending/go?since=weekly",
+    "https://github.com/trending/rust?since=weekly",
+    "https://github.com/trending/swift?since=weekly",
+    "https://github.com/trending/dart?since=weekly",
+    "https://github.com/trending/java?since=weekly"
+  ],
+  "candidate_count": 131,
+  "eligible_count": 116,
+  "history_count": 259,
+  "unseen_count": 90,
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "anomalyco/rune",
+      "repo_id": "R_kgDOVTFxXw",
+      "url": "https://github.com/anomalyco/rune",
+      "weekly_stars": 3217,
+      "total_stars": 14031,
+      "forks": 623,
+      "language": "Rust",
+      "license": "MIT",
+      "last_push_at": "2026-12-22T22:57:16Z",
+      "source_revision": "080b6271e3f0d3e15b2d7c0a718265217a6a8084",
+      "evidence_url": "https://github.com/anomalyco/rune/blob/080b6271e3f0d3e15b2d7c0a718265217a6a8084/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/rust?since=weekly",
+          "rank": 5,
+          "captured_at": "2026-12-23T09:03:21.040987+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "Rune 是用 Rust 编写的原生界面框架，能绘制界面、文字和布局。",
+      "fit_short": "适合研究跨平台桌面界面或需要可脚本检查的界面组件。",
+      "project_fit": "适合研究跨平台桌面界面或需要可脚本检查的界面组件。",
+      "example": "用示例做一个开关，在无窗口模式下输出图片并检查控件树。",
+      "difficulty": "高",
+      "cost": "MIT，需 Rust 工具链及目标平台构建环境。GPU 支持和平台依赖需先核对。",
+      "caution": "项目提供多个平台目标，具体功能与驱动兼容性需要在目标设备验证。",
+      "first_step": "先阅读 hello 示例，制作一个带标签和开关的小窗口。",
+      "diagram_title": "从组件生成原生界面",
+      "diagram_steps": [
+        "界面状态与组件",
+        "布局并绘制文字和控件",
+        "得到可显示的界面"
+      ]
+    },
+    {
+      "rank": 2,
+      "repo": "fastrepl/anarlog",
+      "repo_id": "R_kgDONa1RRQ",
+      "url": "https://github.com/fastrepl/anarlog",
+      "weekly_stars": 2823,
+      "total_stars": 13267,
+      "forks": 1005,
+      "language": "Rust",
+      "license": "MIT",
+      "last_push_at": "2026-12-23T00:54:43Z",
+      "source_revision": "923e112778c20b9592e0fcc29cfd797c45183c20",
+      "evidence_url": "https://github.com/fastrepl/anarlog/blob/923e112778c20b9592e0fcc29cfd797c45183c20/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 10,
+          "captured_at": "2026-12-23T09:03:18.122966+08:00"
+        },
+        {
+          "url": "https://github.com/trending/rust?since=weekly",
+          "rank": 3,
+          "captured_at": "2026-12-23T09:03:21.040987+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "Anarlog 是本地优先的会议笔记工具，可将音频转写并整理成笔记。",
+      "fit_short": "适合需要在会议后回看讨论与行动项的情况。",
+      "project_fit": "适合需要在会议后回看讨论与行动项的情况。",
+      "example": "经参会者同意录制一段测试会议，把转写整理为笔记后人工核对。",
+      "difficulty": "中",
+      "cost": "MIT。主要桌面版本要求 macOS 15 或以上，Windows 和 Linux 版本标为测试阶段。模型与设备成本需核对。",
+      "caution": "录音前取得同意。核对转写是否准确，并确认音频和笔记的保存位置。",
+      "first_step": "先用自愿参与的短测试会议检查转写与笔记。",
+      "diagram_title": "从会议音频整理笔记",
+      "diagram_steps": [
+        "经同意的会议音频",
+        "转写并整理讨论内容",
+        "得到可回看的笔记"
+      ]
+    },
+    {
+      "rank": 3,
+      "repo": "kingcharleslzy-ai/dsh-purge",
+      "repo_id": "R_kgDOVL9IhQ",
+      "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+      "weekly_stars": 2492,
+      "total_stars": 21105,
+      "forks": 6277,
+      "language": "JavaScript",
+      "license": "MIT",
+      "last_push_at": "2026-12-22T18:58:06Z",
+      "source_revision": "1ef536a6df80e09db1d488bc5b5dd37a0c36548c",
+      "evidence_url": "https://github.com/kingcharleslzy-ai/dsh-purge/blob/1ef536a6df80e09db1d488bc5b5dd37a0c36548c/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/javascript?since=weekly",
+          "rank": 2,
+          "captured_at": "2026-12-23T09:03:19.132325+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "dsh-purge 是 DeepSeek Harness 的配置插件，提供提示词管理与宿主状态检查。",
+      "fit_short": "适合使用兼容宿主、需要查看提示词设置和配置状态的开发者。",
+      "project_fit": "适合使用兼容宿主、需要查看提示词设置和配置状态的开发者。",
+      "example": "在测试配置里查看提示词预设，先运行插件自检，再核对宿主是否加载。",
+      "difficulty": "中",
+      "cost": "MIT，需要兼容的 DeepSeek Harness 桌面或网页宿主。模型调用费用按服务商规则计算。",
+      "caution": "版本和配置目录可能影响兼容性。修改配置前备份，文件自检不能证明会话已加载。",
+      "first_step": "先阅读兼容范围，在独立测试配置中查看预设。",
+      "diagram_title": "检查助手配置状态",
+      "diagram_steps": [
+        "宿主版本与提示词配置",
+        "检查配置并展示预设",
+        "得到状态与设置入口"
+      ]
+    },
+    {
+      "rank": 4,
+      "repo": "commaai/openpilot",
+      "repo_id": "MDEwOlJlcG9zaXRvcnk3NDYyNzYxNw==",
+      "url": "https://github.com/commaai/openpilot",
+      "weekly_stars": 2160,
+      "total_stars": 66570,
+      "forks": 11688,
+      "language": "Python",
+      "license": "MIT",
+      "last_push_at": "2026-12-22T22:55:29Z",
+      "source_revision": "9d2c41b2fcc71108cf0bb3d13af06aa900fb3457",
+      "evidence_url": "https://github.com/commaai/openpilot/blob/9d2c41b2fcc71108cf0bb3d13af06aa900fb3457/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 12,
+          "captured_at": "2026-12-23T09:03:18.122966+08:00"
+        },
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 3,
+          "captured_at": "2026-12-23T09:03:19.166009+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "openpilot 是机器人运行系统，项目目前主要用于支持车型的驾驶辅助。",
+      "fit_short": "适合研究驾驶辅助软件架构与车辆适配的工程人员。",
+      "project_fit": "适合研究驾驶辅助软件架构与车辆适配的工程人员。",
+      "example": "先阅读车型支持表与架构文档，了解感知和控制模块如何协作。",
+      "difficulty": "高",
+      "cost": "MIT。车载使用需要兼容设备、车型和连接线束，硬件另计。",
+      "caution": "驾驶辅助需要驾驶员持续负责并遵守当地法规。软件与车辆适配涉及人身安全，先查官方限制。",
+      "first_step": "只阅读支持车型和系统架构，避免未经评估的车载试用。",
+      "diagram_title": "理解驾驶辅助模块",
+      "diagram_steps": [
+        "传感器与车辆状态",
+        "感知环境并计算辅助控制",
+        "输出辅助控制信号"
+      ]
+    },
+    {
+      "rank": 5,
+      "repo": "immich-app/immich",
+      "repo_id": "R_kgDOGyI-8A",
+      "url": "https://github.com/immich-app/immich",
+      "weekly_stars": 2114,
+      "total_stars": 123621,
+      "forks": 8045,
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "last_push_at": "2026-12-23T00:35:16Z",
+      "source_revision": "c1404a48f30751361513a640122b3201df9e4852",
+      "evidence_url": "https://github.com/immich-app/immich/blob/c1404a48f30751361513a640122b3201df9e4852/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/typescript?since=weekly",
+          "rank": 14,
+          "captured_at": "2026-12-23T09:03:19.255132+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "Immich 是可自行部署的照片和视频管理系统，提供备份与浏览界面。",
+      "fit_short": "适合希望在自有服务器集中管理照片和视频的情况。",
+      "project_fit": "适合希望在自有服务器集中管理照片和视频的情况。",
+      "example": "在测试服务器上传一组自制图片，检查时间线与备份流程。",
+      "difficulty": "中",
+      "cost": "AGPL-3.0。需要服务器、存储和部署维护资源，远程访问与备份也有成本。",
+      "caution": "照片可能含位置和人物信息。自托管需配置访问权限、更新和独立备份。",
+      "first_step": "用少量非敏感图片在隔离环境验证上传与恢复。",
+      "diagram_title": "从照片备份到时间线",
+      "diagram_steps": [
+        "照片与视频文件",
+        "上传并整理媒体信息",
+        "得到可浏览的时间线"
+      ]
+    }
+  ],
+  "schema_version": 3,
+  "timezone": "Asia/Shanghai",
+  "editor_note": "本期介绍原生界面、会议笔记、助手配置、驾驶辅助和照片管理。热度为滚动一周新增 Star，说明来自公开文档，本期未安装或运行项目。",
+  "exclusions": []
+}
