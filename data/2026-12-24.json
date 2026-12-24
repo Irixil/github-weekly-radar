@@ -1,0 +1,235 @@
+{
+  "issue_date": "2026-12-24",
+  "source_urls": [
+    "https://github.com/trending?since=weekly",
+    "https://github.com/trending/python?since=weekly",
+    "https://github.com/trending/typescript?since=weekly",
+    "https://github.com/trending/javascript?since=weekly",
+    "https://github.com/trending/go?since=weekly",
+    "https://github.com/trending/rust?since=weekly",
+    "https://github.com/trending/swift?since=weekly",
+    "https://github.com/trending/dart?since=weekly",
+    "https://github.com/trending/java?since=weekly"
+  ],
+  "candidate_count": 129,
+  "eligible_count": 120,
+  "history_count": 264,
+  "unseen_count": 91,
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "sickn33/agentic-awesome-skills",
+      "repo_id": "R_kgDOQ536sA",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "weekly_stars": 2983,
+      "total_stars": 54718,
+      "forks": 7821,
+      "language": "Python",
+      "license": "MIT",
+      "last_push_at": "2026-12-23T16:57:50Z",
+      "source_revision": "b1f2faafe4493431ea42b85ca1172bef8d63f47f",
+      "evidence_url": "https://github.com/sickn33/agentic-awesome-skills/blob/b1f2faafe4493431ea42b85ca1172bef8d63f47f/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 12,
+          "captured_at": "2026-12-24T10:52:51.418428+08:00"
+        },
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 6,
+          "captured_at": "2026-12-24T10:52:54.616040+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "汇集给 AI 编程助手使用的技能说明文件，帮助按主题查找可重复的任务流程。",
+      "fit_short": "适合想给助手补充一项明确工作方法的开发者。",
+      "project_fit": "适合想给助手补充一项明确工作方法的开发者。",
+      "example": "查找代码审查技能，阅读其来源和许可，再在测试仓库里评估是否适用。",
+      "difficulty": "低",
+      "cost": "MIT；目录可免费浏览。单个技能可能有不同来源和许可，模型服务费用另计。",
+      "caution": "目录中的技能数量多，来源和质量各异。安装前检查内容、许可和会执行的操作。",
+      "first_step": "只选一个技能，核对来源、许可证和权限后再试用。",
+      "diagram_title": "按主题查找技能说明",
+      "diagram_steps": [
+        "想完成的开发任务",
+        "按分类浏览技能目录",
+        "得到可进一步核对的说明"
+      ]
+    },
+    {
+      "rank": 2,
+      "repo": "NVIDIA/garak",
+      "repo_id": "R_kgDOJhfZ-g",
+      "url": "https://github.com/NVIDIA/garak",
+      "weekly_stars": 2364,
+      "total_stars": 12923,
+      "forks": 1909,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-12-22T20:49:28Z",
+      "source_revision": "c4f36935c6420af192cd3668bb9b785e8284653d",
+      "evidence_url": "https://github.com/NVIDIA/garak/blob/c4f36935c6420af192cd3668bb9b785e8284653d/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 8,
+          "captured_at": "2026-12-24T10:52:54.616040+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "用于检查大语言模型应用是否容易出现不希望的输出或行为。",
+      "fit_short": "适合在自己的测试模型或应用上做安全评估。",
+      "project_fit": "适合在自己的测试模型或应用上做安全评估。",
+      "example": "对自有测试端点选择一组提示注入检查项，查看检测结果并由团队复核。",
+      "difficulty": "中",
+      "cost": "Apache-2.0，工具可免费使用。连接的模型服务或算力可能收费。",
+      "caution": "只测试自己拥有或获准评估的模型和应用。探针结果需要人工判断，不能替代安全审核。",
+      "first_step": "先用本地测试模型运行一类低风险检查，保存配置和结果供复核。",
+      "diagram_title": "检查模型应用的薄弱环节",
+      "diagram_steps": [
+        "自有测试模型或应用",
+        "发送安全测试提示并检测输出",
+        "得到供复核的风险记录"
+      ]
+    },
+    {
+      "rank": 3,
+      "repo": "experientiallabs/experiential",
+      "repo_id": "R_kgDOTEYNUA",
+      "url": "https://github.com/experientiallabs/experiential",
+      "weekly_stars": 1995,
+      "total_stars": 25734,
+      "forks": 402,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-12-24T02:19:16Z",
+      "source_revision": "a90b3d881aaf51136fec3d41a905d816fbeb4aa5",
+      "evidence_url": "https://github.com/experientiallabs/experiential/blob/a90b3d881aaf51136fec3d41a905d816fbeb4aa5/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 15,
+          "captured_at": "2026-12-24T10:52:54.616040+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "为不同模型提供统一接口、访问规则和预算控制，也能比较任务表现。",
+      "fit_short": "适合团队需要统一接入多个模型并管理调用额度的情况。",
+      "project_fit": "适合团队需要统一接入多个模型并管理调用额度的情况。",
+      "example": "给测试团队创建小额预算和单独密钥，通过兼容接口接入一个开发工具。",
+      "difficulty": "中",
+      "cost": "Apache-2.0。自带本地网关；云端或外部模型按各服务商计费。",
+      "caution": "README 提到首次向导的预算默认值；上线前核实密钥保存、日志与模型供应商的数据规则。",
+      "first_step": "先在本机接一个测试供应商，设置低预算并验证密钥轮换。",
+      "diagram_title": "统一模型接口和预算",
+      "diagram_steps": [
+        "模型供应商与调用方",
+        "通过网关执行权限和预算规则",
+        "得到统一接口及用量记录"
+      ]
+    },
+    {
+      "rank": 4,
+      "repo": "deepseek-ai/3FS",
+      "repo_id": "R_kgDOOAeK4Q",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "weekly_stars": 1847,
+      "total_stars": 12567,
+      "forks": 1320,
+      "language": "C++",
+      "license": "MIT",
+      "last_push_at": "2026-12-23T07:09:17Z",
+      "source_revision": "721c286b1c0ae99b7d2540bf40e2f954514ea707",
+      "evidence_url": "https://github.com/deepseek-ai/3FS/blob/721c286b1c0ae99b7d2540bf40e2f954514ea707/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 4,
+          "captured_at": "2026-12-24T10:52:51.418428+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "为 AI 训练和推理集群提供共享分布式文件系统，支持高并发读写。",
+      "fit_short": "适合有多台计算节点和大量训练数据的基础设施团队。",
+      "project_fit": "适合有多台计算节点和大量训练数据的基础设施团队。",
+      "example": "先用项目的单机演示了解目录挂载和文件读写，再评估集群部署条件。",
+      "difficulty": "高",
+      "cost": "MIT。实际部署需要多节点、SSD、网络设备和运维资源，成本取决于规模。",
+      "caution": "项目面向大型存储集群，README 列出 FoundationDB、FUSE 等依赖。不要将性能宣传当作目标环境实测。",
+      "first_step": "阅读单机演示和部署指南，估算硬件与依赖后再做小规模评估。",
+      "diagram_title": "让多个节点共享训练文件",
+      "diagram_steps": [
+        "多节点数据与存储设备",
+        "分布式服务协调并提供文件接口",
+        "得到共享文件空间"
+      ]
+    },
+    {
+      "rank": 5,
+      "repo": "l0ng-ai/openidea",
+      "repo_id": "R_kgDOVSLamg",
+      "url": "https://github.com/l0ng-ai/openidea",
+      "weekly_stars": 1617,
+      "total_stars": 16791,
+      "forks": 1665,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-12-24T02:09:48Z",
+      "source_revision": "4608c71624a0b864feebb398a4a78010701f1841",
+      "evidence_url": "https://github.com/l0ng-ai/openidea/blob/4608c71624a0b864feebb398a4a78010701f1841/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/typescript?since=weekly",
+          "rank": 9,
+          "captured_at": "2026-12-24T10:52:53.131039+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "OpenIDEA 是用 Rust 构建的桌面 IDE，提供代码编辑、搜索和插件等开发功能。",
+      "fit_short": "适合想评估另一种桌面代码编辑环境的开发者。",
+      "project_fit": "适合想评估另一种桌面代码编辑环境的开发者。",
+      "example": "用一个公开示例项目打开工作区，试用文件搜索和编辑，再核对构建工具支持。",
+      "difficulty": "中",
+      "cost": "Apache-2.0。桌面应用可从发布页获取；具体平台和插件兼容性要查看当前文档。",
+      "caution": "项目借鉴 IntelliJ IDEA 的交互习惯，不等于 JetBrains 产品。迁移前核对语言工具和插件支持。",
+      "first_step": "先在副本中打开小型项目，测试编辑、搜索和常用构建流程。",
+      "diagram_title": "在桌面编辑代码项目",
+      "diagram_steps": [
+        "代码项目与开发工具链",
+        "打开文件并使用编辑和搜索",
+        "得到可继续开发的工作区"
+      ]
+    }
+  ],
+  "schema_version": 3,
+  "timezone": "Asia/Shanghai",
+  "editor_note": "本期从技能目录和模型安全测试，延伸到模型网关、分布式文件系统与桌面 IDE。热度使用 GitHub 滚动周榜的新增 Star。说明整理自固定版本 README，本期没有安装或运行项目。",
+  "exclusions": [
+    {
+      "repo": "HKUDS/Vibe-Trading",
+      "source_url": "https://github.com/trending?since=weekly",
+      "reason": "面向交易决策的工具可能影响真实资金决策，本期暂不作投资相关推荐。"
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "source_url": "https://github.com/trending?since=weekly",
+      "reason": "用途涉及捕获第三方网站流量并生成 API 客户端，需先核对目标站点授权与使用条款。"
+    },
+    {
+      "repo": "ruvnet/RuView",
+      "source_url": "https://github.com/trending/rust?since=weekly",
+      "reason": "README 描述通过 Wi-Fi 推断姿势与生命体征，涉及敏感健康与隐私信息，暂不纳入通用推荐。"
+    },
+    {
+      "repo": "0x4m4/hexstrike-ai",
+      "source_url": "https://github.com/trending?since=weekly",
+      "reason": "项目定位为 AI 安全测试代理，主动测试能力和使用范围需要更严格核验，暂不推荐。"
+    }
+  ]
+}
