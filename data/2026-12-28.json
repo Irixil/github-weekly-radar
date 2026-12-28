@@ -1,0 +1,224 @@
+{
+  "issue_date": "2026-12-28",
+  "source_urls": [
+    "https://github.com/trending?since=weekly",
+    "https://github.com/trending/python?since=weekly",
+    "https://github.com/trending/typescript?since=weekly",
+    "https://github.com/trending/javascript?since=weekly",
+    "https://github.com/trending/go?since=weekly",
+    "https://github.com/trending/rust?since=weekly",
+    "https://github.com/trending/swift?since=weekly",
+    "https://github.com/trending/dart?since=weekly",
+    "https://github.com/trending/java?since=weekly"
+  ],
+  "candidate_count": 149,
+  "eligible_count": 138,
+  "history_count": 269,
+  "unseen_count": 107,
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "ccch1mneyyy/dsh-Go",
+      "repo_id": "R_kgDOVWlZiw",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "weekly_stars": 15352,
+      "total_stars": 81914,
+      "forks": 3410,
+      "language": "Dart",
+      "license": "AGPL-3.0",
+      "last_push_at": "2026-12-27T16:51:08Z",
+      "source_revision": "8d197d8a9f0f77bdcaf953cc5c05e514425a1032",
+      "evidence_url": "https://github.com/ccch1mneyyy/dsh-Go/blob/8d197d8a9f0f77bdcaf953cc5c05e514425a1032/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/dart?since=weekly",
+          "rank": 3,
+          "captured_at": "2026-12-28T10:08:48.036272+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "在手机或电脑上用图形界面操作 DeepSeek Harness 等编程助手。",
+      "fit_short": "希望跨设备查看和推进编程助手任务时。",
+      "project_fit": "希望跨设备查看和推进编程助手任务时。",
+      "example": "例如在手机上查看电脑里的助手会话，并给正在进行的任务补充说明。",
+      "difficulty": "中",
+      "cost": "客户端开源免费。模型调用和远程主机的费用取决于配置。",
+      "caution": "这是社区客户端。远程连接和工具权限需要谨慎设置，助手执行命令会影响真实数据。",
+      "first_step": "先用一个临时目录和低权限会话体验远程连接。",
+      "diagram_title": "跨设备操作编程助手",
+      "diagram_steps": [
+        "会话与任务",
+        "客户端连接助手",
+        "查看进度与回复"
+      ]
+    },
+    {
+      "rank": 2,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "repo_id": "R_kgDOQfttOw",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "weekly_stars": 7935,
+      "total_stars": 173899,
+      "forks": 18040,
+      "language": "Python",
+      "license": "MIT",
+      "last_push_at": "2026-12-27T22:07:15Z",
+      "source_revision": "336a501bafa5d34c3d91f39b45d35636d410252b",
+      "evidence_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/336a501bafa5d34c3d91f39b45d35636d410252b/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 9,
+          "captured_at": "2026-12-28T10:08:43.252718+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "为 AI 编程助手提供界面设计规则和设计方案生成指引。",
+      "fit_short": "需要快速整理网站或应用的配色、字体与布局方向时。",
+      "project_fit": "需要快速整理网站或应用的配色、字体与布局方向时。",
+      "example": "例如给一个库存看板生成设计系统建议，再据此制作页面原型。",
+      "difficulty": "低",
+      "cost": "基础项目开源；高级版另有付费方案。部分助手使用的模型可能收费。",
+      "caution": "生成的规则需要人工检查，尤其是可访问性与平台规范。",
+      "first_step": "先为一个单页看板生成设计建议，对照实际页面调整。",
+      "diagram_title": "从需求到界面设计建议",
+      "diagram_steps": [
+        "页面类型与需求",
+        "检索设计规则",
+        "得到设计建议"
+      ]
+    },
+    {
+      "rank": 3,
+      "repo": "kalil0321/reverse-api-engineer",
+      "repo_id": "R_kgDOQtyyfg",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "weekly_stars": 7331,
+      "total_stars": 13974,
+      "forks": 1293,
+      "language": "Python",
+      "license": "MIT",
+      "last_push_at": "2026-12-28T01:07:34Z",
+      "source_revision": "965e54a7042662c70406e4913c7f27afb975b3e8",
+      "evidence_url": "https://github.com/kalil0321/reverse-api-engineer/blob/965e54a7042662c70406e4913c7f27afb975b3e8/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 6,
+          "captured_at": "2026-12-28T10:08:42.921475+08:00"
+        },
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 3,
+          "captured_at": "2026-12-28T10:08:43.252718+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "观察网页请求并辅助编写调用这些请求的客户端代码。",
+      "fit_short": "有授权访问的网站缺少公开 API 文档，需要了解页面如何取数时。",
+      "project_fit": "有授权访问的网站缺少公开 API 文档，需要了解页面如何取数时。",
+      "example": "例如在有权限的测试站点记录商品列表请求，再整理成可调用的客户端。",
+      "difficulty": "中",
+      "cost": "代码开源。使用的 AI 服务可能收费，浏览器环境也需配置。",
+      "caution": "仅研究获授权的网站。请求记录可能含登录凭证，生成代码需要审查。",
+      "first_step": "从无需登录的授权测试页面开始，检查记录中是否含敏感信息。",
+      "diagram_title": "从网页请求到客户端",
+      "diagram_steps": [
+        "授权页面请求",
+        "分析请求与参数",
+        "生成客户端代码"
+      ]
+    },
+    {
+      "rank": 4,
+      "repo": "google/GNM",
+      "repo_id": "R_kgDORujw8g",
+      "url": "https://github.com/google/GNM",
+      "weekly_stars": 6797,
+      "total_stars": 10628,
+      "forks": 981,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-12-21T22:18:10Z",
+      "source_revision": "69a73d4e70c0daacdb2af9e71cc8e52260868781",
+      "evidence_url": "https://github.com/google/GNM/blob/69a73d4e70c0daacdb2af9e71cc8e52260868781/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 1,
+          "captured_at": "2026-12-28T10:08:42.921475+08:00"
+        },
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 1,
+          "captured_at": "2026-12-28T10:08:43.252718+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "用参数化的三维人体模型和预测工具研究头部与人体形状。",
+      "fit_short": "需要处理人体几何或研究从图片拟合头部模型时。",
+      "project_fit": "需要处理人体几何或研究从图片拟合头部模型时。",
+      "example": "例如用一张 RGB 图片研究头部网格拟合，再查看生成的三维形状。",
+      "difficulty": "高",
+      "cost": "代码采用 Apache 2.0。需要 Python 3.12 及相关渲染依赖，计算资源成本另计。",
+      "caution": "人体数据涉及隐私与授权。模型权重和数据获取条件需单独核对。",
+      "first_step": "先阅读头部预测示例，核对依赖及数据许可，再用授权样例评估。",
+      "diagram_title": "从图像研究头部形状",
+      "diagram_steps": [
+        "输入 RGB 图片",
+        "推断并拟合头部",
+        "查看三维网格"
+      ]
+    },
+    {
+      "rank": 5,
+      "repo": "Thysrael/Horizon",
+      "repo_id": "R_kgDORUj52g",
+      "url": "https://github.com/Thysrael/Horizon",
+      "weekly_stars": 4365,
+      "total_stars": 21173,
+      "forks": 2841,
+      "language": "Python",
+      "license": "MIT",
+      "last_push_at": "2026-12-28T00:02:33Z",
+      "source_revision": "c9e1a7323492c549348db213dee7907b706620b4",
+      "evidence_url": "https://github.com/Thysrael/Horizon/blob/c9e1a7323492c549348db213dee7907b706620b4/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 4,
+          "captured_at": "2026-12-28T10:08:42.921475+08:00"
+        },
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 2,
+          "captured_at": "2026-12-28T10:08:43.252718+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "把多个新闻来源整理成按主题筛选的每日简报。",
+      "fit_short": "需要持续跟踪技术资讯并按自己的阅读标准筛选时。",
+      "project_fit": "需要持续跟踪技术资讯并按自己的阅读标准筛选时。",
+      "example": "例如汇集几个技术 RSS，按工程主题去重评分，生成中文 Markdown 简报。",
+      "difficulty": "中",
+      "cost": "代码开源；模型服务和额外资讯源可能收费，取决于配置。",
+      "caution": "摘要可能遗漏或误解原文。外部来源与通知渠道需要自行配置。",
+      "first_step": "先接入两个公开 RSS，设定一个主题并检查简报与原文。",
+      "diagram_title": "从新闻来源到每日简报",
+      "diagram_steps": [
+        "公开新闻来源",
+        "按主题筛选去重",
+        "生成每日简报"
+      ]
+    }
+  ],
+  "schema_version": 3,
+  "timezone": "Asia/Shanghai",
+  "editor_note": "想整理界面设计思路，可以先看 UI UX Pro Max；需要跟踪公开资讯，可以了解 Horizon。其余项目分别面向编程助手操作、网页请求研究和三维人体研究。",
+  "exclusions": []
+}
