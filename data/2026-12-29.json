@@ -1,0 +1,219 @@
+{
+  "issue_date": "2026-12-29",
+  "source_urls": [
+    "https://github.com/trending?since=weekly",
+    "https://github.com/trending/python?since=weekly",
+    "https://github.com/trending/typescript?since=weekly",
+    "https://github.com/trending/javascript?since=weekly",
+    "https://github.com/trending/go?since=weekly",
+    "https://github.com/trending/rust?since=weekly",
+    "https://github.com/trending/swift?since=weekly",
+    "https://github.com/trending/dart?since=weekly",
+    "https://github.com/trending/java?since=weekly"
+  ],
+  "candidate_count": 143,
+  "eligible_count": 132,
+  "history_count": 274,
+  "unseen_count": 99,
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "Panniantong/Agent-Reach",
+      "repo_id": "R_kgDORXS4VA",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "weekly_stars": 5726,
+      "total_stars": 128639,
+      "forks": 11603,
+      "language": "Python",
+      "license": "MIT",
+      "last_push_at": "2026-12-28T09:25:09Z",
+      "source_revision": "6b0b283ef90c6078ba1e49d84bfd8b1b24b05722",
+      "evidence_url": "https://github.com/Panniantong/Agent-Reach/blob/6b0b283ef90c6078ba1e49d84bfd8b1b24b05722/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 16,
+          "captured_at": "2026-12-29T08:56:45.411462+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "给 AI 助手连接多个公开内容平台，帮助读取帖子、字幕和仓库讨论。",
+      "fit_short": "需要跨平台查找公开资料并整理时。",
+      "project_fit": "需要跨平台查找公开资料并整理时。",
+      "example": "例如让助手读取一个公开 B 站视频的字幕，整理成带要点的笔记。",
+      "difficulty": "中",
+      "cost": "本地开源版免费。部分平台需登录，语音转写可能需要付费服务。云端版按量收费。",
+      "caution": "遵守平台条款和内容授权。登录状态及第三方服务的数据处理方式需要核对。",
+      "first_step": "先选一个无需登录的公开视频，核对字幕与原文。",
+      "diagram_title": "从平台内容到阅读笔记",
+      "diagram_steps": [
+        "公开视频链接",
+        "读取视频字幕",
+        "整理内容要点"
+      ]
+    },
+    {
+      "rank": 2,
+      "repo": "HeyPuter/everything",
+      "repo_id": "R_kgDOVHytVw",
+      "url": "https://github.com/HeyPuter/everything",
+      "weekly_stars": 4821,
+      "total_stars": 16100,
+      "forks": 1597,
+      "language": "JavaScript",
+      "license": "MIT",
+      "last_push_at": "2026-12-18T00:54:12Z",
+      "source_revision": "29453aee8ca22aa6128d7eb7a5e91353de000631",
+      "evidence_url": "https://github.com/HeyPuter/everything/blob/29453aee8ca22aa6128d7eb7a5e91353de000631/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/javascript?since=weekly",
+          "rank": 8,
+          "captured_at": "2026-12-29T08:56:45.791205+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "把一批开源应用的源码和入口集中在一个仓库，供查看与本地开发。",
+      "fit_short": "想比较办公、创作或协作应用的开源实现时。",
+      "project_fit": "想比较办公、创作或协作应用的开源实现时。",
+      "example": "例如在应用目录中找到白板项目，阅读源码并了解本地启动方式。",
+      "difficulty": "中",
+      "cost": "仓库主要采用 MIT 许可。各应用依赖和托管服务的费用需分别核对。",
+      "caution": "这是持续建设的应用集合，各子项目成熟度不同。第三方依赖可能有单独许可。",
+      "first_step": "先阅读一个感兴趣的应用目录和依赖清单。",
+      "diagram_title": "从应用目录到源码",
+      "diagram_steps": [
+        "选择应用类别",
+        "定位对应源码",
+        "阅读或本地开发"
+      ]
+    },
+    {
+      "rank": 3,
+      "repo": "google-gemini/demolab",
+      "repo_id": "R_kgDOVQvlIg",
+      "url": "https://github.com/google-gemini/demolab",
+      "weekly_stars": 3496,
+      "total_stars": 11668,
+      "forks": 723,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-12-24T15:00:21Z",
+      "source_revision": "19edd061dae1c4d792928177b7b8a16f0de8e7b6",
+      "evidence_url": "https://github.com/google-gemini/demolab/blob/19edd061dae1c4d792928177b7b8a16f0de8e7b6/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/javascript?since=weekly",
+          "rank": 3,
+          "captured_at": "2026-12-29T08:56:45.791205+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "提供给 AI 编程助手使用的研究、网页设计和可视化工作说明。",
+      "fit_short": "需要让助手按明确步骤做研究或制作网页原型时。",
+      "project_fit": "需要让助手按明确步骤做研究或制作网页原型时。",
+      "example": "例如用研究可视化说明，让助手为一份技术研究设计流程图。",
+      "difficulty": "低",
+      "cost": "技能文件采用 Apache 2.0。执行依赖所选助手和模型服务，可能产生费用。",
+      "caution": "技能对结果的帮助依赖助手能力。研究引用和生成的图仍需核查。",
+      "first_step": "先阅读一项技能的说明，用公开主题检查输出结构。",
+      "diagram_title": "从任务到技能指导",
+      "diagram_steps": [
+        "提出研究任务",
+        "助手读取技能说明",
+        "得到研究与图解草稿"
+      ]
+    },
+    {
+      "rank": 4,
+      "repo": "HKUDS/Vibe-Trading",
+      "repo_id": "R_kgDOR2y1_A",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "weekly_stars": 3228,
+      "total_stars": 44616,
+      "forks": 6979,
+      "language": "Python",
+      "license": "MIT",
+      "last_push_at": "2026-12-28T16:35:32Z",
+      "source_revision": "30accc2bdba99a27b91a76a8223b1df18f91ae41",
+      "evidence_url": "https://github.com/HKUDS/Vibe-Trading/blob/30accc2bdba99a27b91a76a8223b1df18f91ae41/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 8,
+          "captured_at": "2026-12-29T08:56:44.735946+08:00"
+        },
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 4,
+          "captured_at": "2026-12-29T08:56:45.411462+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "用 AI 助手辅助金融资料研究、策略回测和模拟交易记录。",
+      "fit_short": "想用历史数据探索研究流程和模拟策略时。",
+      "project_fit": "想用历史数据探索研究流程和模拟策略时。",
+      "example": "例如用历史价格回测一个简单策略，查看收益曲线和回撤记录。",
+      "difficulty": "高",
+      "cost": "代码采用 MIT 许可。模型、行情数据和券商服务可能收费，需要分别确认。",
+      "caution": "回测不代表未来收益。工具也支持真实券商交易，研究时不要连接实盘账户。",
+      "first_step": "先用历史数据做模拟回测，核查数据范围和交易成本设置。",
+      "diagram_title": "从历史数据到回测报告",
+      "diagram_steps": [
+        "历史价格与策略",
+        "模拟策略交易",
+        "查看回测报告"
+      ]
+    },
+    {
+      "rank": 5,
+      "repo": "0x0funky/agent-sprite-forge",
+      "repo_id": "R_kgDOSK6S5Q",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "weekly_stars": 3153,
+      "total_stars": 10760,
+      "forks": 927,
+      "language": "Python",
+      "license": "MIT",
+      "last_push_at": "2026-12-28T13:38:02Z",
+      "source_revision": "76e432ef1901038731ef4404508fe63ab9468342",
+      "evidence_url": "https://github.com/0x0funky/agent-sprite-forge/blob/76e432ef1901038731ef4404508fe63ab9468342/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 11,
+          "captured_at": "2026-12-29T08:56:44.735946+08:00"
+        },
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 7,
+          "captured_at": "2026-12-29T08:56:45.411462+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "给 AI 助手一套制作二维游戏角色、动作和地图素材的流程。",
+      "fit_short": "需要为小游戏原型制作角色动画或地图素材时。",
+      "project_fit": "需要为小游戏原型制作角色动画或地图素材时。",
+      "example": "例如描述一个行走角色，让助手生成动作帧并整理成游戏引擎可用的图集。",
+      "difficulty": "中",
+      "cost": "代码和文档采用 MIT。图像生成依赖所用 AI 服务，费用及使用条款另计。",
+      "caution": "生成图像的权利受模型服务条款影响。需人工检查动作连贯性和素材授权。",
+      "first_step": "先做一个简单角色的走路动作，检查每帧对齐。",
+      "diagram_title": "从角色描述到动画素材",
+      "diagram_steps": [
+        "角色与动作描述",
+        "生成并检查帧",
+        "导出图集和动画"
+      ]
+    }
+  ],
+  "schema_version": 3,
+  "timezone": "Asia/Shanghai",
+  "editor_note": "想整理公开平台资料，可先了解 Agent Reach；做游戏原型可看 Agent Sprite Forge。其余项目分别提供应用源码目录、助手技能和金融研究工具。",
+  "exclusions": []
+}
