@@ -1,0 +1,230 @@
+{
+  "issue_date": "2026-12-30",
+  "source_urls": [
+    "https://github.com/trending?since=weekly",
+    "https://github.com/trending/python?since=weekly",
+    "https://github.com/trending/typescript?since=weekly",
+    "https://github.com/trending/javascript?since=weekly",
+    "https://github.com/trending/go?since=weekly",
+    "https://github.com/trending/rust?since=weekly",
+    "https://github.com/trending/swift?since=weekly",
+    "https://github.com/trending/dart?since=weekly",
+    "https://github.com/trending/java?since=weekly"
+  ],
+  "candidate_count": 142,
+  "eligible_count": 129,
+  "history_count": 279,
+  "unseen_count": 95,
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "NVIDIA/NOCA",
+      "repo_id": "R_kgDOTfjnzQ",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "weekly_stars": 7007,
+      "total_stars": 14513,
+      "forks": 1306,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-12-29T20:53:22Z",
+      "source_revision": "647b9baf596c96cd6eae829515d32f01ec547674",
+      "evidence_url": "https://github.com/NVIDIA/NOCA/blob/647b9baf596c96cd6eae829515d32f01ec547674/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 2,
+          "captured_at": "2026-12-30T09:01:07.582134+08:00"
+        },
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 2,
+          "captured_at": "2026-12-30T09:01:09.327614+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "为研究者提供隔离环境，观察和评估 AI 助手使用桌面、浏览器与终端的过程。",
+      "fit_short": "需要比较助手在电脑任务中的行为和权限控制时。",
+      "project_fit": "需要比较助手在电脑任务中的行为和权限控制时。",
+      "example": "例如在隔离虚拟机中安排一个网页操作任务，查看助手的动作记录和结果。",
+      "difficulty": "高",
+      "cost": "工具开源。需要虚拟机环境，模型调用和计算资源可能产生费用。",
+      "caution": "隔离配置需要审查。不要把真实账户凭证放进实验环境。",
+      "first_step": "先阅读快速入门和示例，规划一个无敏感数据的任务。",
+      "diagram_title": "从任务到行为记录",
+      "diagram_steps": [
+        "隔离环境与任务",
+        "助手执行操作",
+        "查看动作记录"
+      ]
+    },
+    {
+      "rank": 2,
+      "repo": "thisnick/agent-wechat",
+      "repo_id": "R_kgDORGC2cw",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "weekly_stars": 4352,
+      "total_stars": 5143,
+      "forks": 2124,
+      "language": "Rust",
+      "license": "MIT",
+      "last_push_at": "2026-12-28T11:16:17Z",
+      "source_revision": "06ecc2f2def6cee634e3f5df248ac4eb4d7bfb31",
+      "evidence_url": "https://github.com/thisnick/agent-wechat/blob/06ecc2f2def6cee634e3f5df248ac4eb4d7bfb31/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/rust?since=weekly",
+          "rank": 6,
+          "captured_at": "2026-12-30T09:01:11.825359+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "提供桌面、命令行和接口形式的微信客户端，供脚本或助手连接。",
+      "fit_short": "需要研究授权账号的消息接口或客户端自动化时。",
+      "project_fit": "需要研究授权账号的消息接口或客户端自动化时。",
+      "example": "例如在测试账号获授权的环境中，研究如何通过接口读取消息事件。",
+      "difficulty": "高",
+      "cost": "代码采用 MIT 许可。服务平台规则和运行环境需单独核对。",
+      "caution": "这是第三方客户端，账号安全及平台规则需要谨慎评估。消息包含隐私，避免泄露。",
+      "first_step": "先阅读接口与账号授权说明，使用模拟消息设计测试。",
+      "diagram_title": "从账号授权到消息事件",
+      "diagram_steps": [
+        "授权账号与请求",
+        "客户端处理消息",
+        "读取消息事件"
+      ]
+    },
+    {
+      "rank": 3,
+      "repo": "sergebulaev/linkedin-skills",
+      "repo_id": "R_kgDOSClb7w",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "weekly_stars": 2594,
+      "total_stars": 9408,
+      "forks": 1212,
+      "language": "Python",
+      "license": "MIT",
+      "last_push_at": "2026-12-29T11:04:26Z",
+      "source_revision": "690673a8f3a35af334ce5b816dce40d533bad9fe",
+      "evidence_url": "https://github.com/sergebulaev/linkedin-skills/blob/690673a8f3a35af334ce5b816dce40d533bad9fe/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 13,
+          "captured_at": "2026-12-30T09:01:07.582134+08:00"
+        },
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 10,
+          "captured_at": "2026-12-30T09:01:09.327614+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "给 AI 助手提供面向 LinkedIn 内容草拟和互动的工作说明。",
+      "fit_short": "需要整理职业社交平台的内容草稿时。",
+      "project_fit": "需要整理职业社交平台的内容草稿时。",
+      "example": "例如让助手根据一份公开活动介绍写一条帖子草稿，再由人审阅。",
+      "difficulty": "低",
+      "cost": "技能代码开源。使用的助手订阅和第三方服务可能收费。",
+      "caution": "公开发帖前检查事实和平台规则。不要让助手未经批准发布。",
+      "first_step": "先阅读一项写帖技能，用虚构活动信息生成草稿。",
+      "diagram_title": "从活动资料到帖子草稿",
+      "diagram_steps": [
+        "公开活动资料",
+        "助手按技能起草",
+        "人工审阅草稿"
+      ]
+    },
+    {
+      "rank": 4,
+      "repo": "earendil-works/pi",
+      "repo_id": "R_kgDOPbFNkw",
+      "url": "https://github.com/earendil-works/pi",
+      "weekly_stars": 2224,
+      "total_stars": 130516,
+      "forks": 17016,
+      "language": "TypeScript",
+      "license": "MIT",
+      "last_push_at": "2026-12-30T01:00:41Z",
+      "source_revision": "6549fef836a13f6e9e8a073761c809616e5dd19a",
+      "evidence_url": "https://github.com/earendil-works/pi/blob/6549fef836a13f6e9e8a073761c809616e5dd19a/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/typescript?since=weekly",
+          "rank": 6,
+          "captured_at": "2026-12-30T09:01:09.726406+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "提供可扩展的 AI 助手运行框架，支持通过扩展和技能调整工作方式。",
+      "fit_short": "想为命令行助手定制工具与工作流程时。",
+      "project_fit": "想为命令行助手定制工具与工作流程时。",
+      "example": "例如为代码仓库准备一份检查清单，让助手按技能说明逐项检查。",
+      "difficulty": "中",
+      "cost": "代码采用 MIT 许可。模型服务可能需要订阅或按量付费，运行需相应环境。",
+      "caution": "扩展可能执行代码。接入前检查权限和来源，避免读取无关文件。",
+      "first_step": "先在临时目录阅读技能机制，选择一个只读检查任务。",
+      "diagram_title": "从任务到助手结果",
+      "diagram_steps": [
+        "任务与技能说明",
+        "助手调用模型与工具",
+        "查看任务结果"
+      ]
+    },
+    {
+      "rank": 5,
+      "repo": "google/or-tools",
+      "repo_id": "MDEwOlJlcG9zaXRvcnkzMTEwMjA5Mg==",
+      "url": "https://github.com/google/or-tools",
+      "weekly_stars": 2132,
+      "total_stars": 16895,
+      "forks": 2812,
+      "language": "C++",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-12-29T17:01:52Z",
+      "source_revision": "56d1c748bbccaa2c40240d8505e37aaddb413fab",
+      "evidence_url": "https://github.com/google/or-tools/blob/56d1c748bbccaa2c40240d8505e37aaddb413fab/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 17,
+          "captured_at": "2026-12-30T09:01:07.582134+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "用数学优化工具求解路线、排班和分配等有约束的问题。",
+      "fit_short": "需要在多种安排中寻找满足规则的方案时。",
+      "project_fit": "需要在多种安排中寻找满足规则的方案时。",
+      "example": "例如给几辆配送车设置载重和送达点，计算一组候选路线。",
+      "difficulty": "中",
+      "cost": "核心工具采用 Apache 2.0 许可。部分外部求解器可能另有授权费用。",
+      "caution": "结果依赖输入和约束。规模较大时需设置求解时间并核查可行性。",
+      "first_step": "先用少量虚构地点建立路线问题，检查载重和路径约束。",
+      "diagram_title": "从配送约束到候选路线",
+      "diagram_steps": [
+        "地点与车辆约束",
+        "求解路线组合",
+        "得到候选路线"
+      ]
+    }
+  ],
+  "schema_version": 3,
+  "timezone": "Asia/Shanghai",
+  "editor_note": "想研究助手的电脑操作，可先看 NOCA；需要做路线或排班优化，可了解 OR-Tools。其余项目分别涉及第三方消息客户端、内容草拟和助手扩展。",
+  "exclusions": [
+    {
+      "repo": "hacksider/Deep-Live-Cam",
+      "source_url": "https://github.com/hacksider/Deep-Live-Cam/blob/09fea18cb58980e9c60f2916ded0cb5ec7396619/README.md",
+      "reason": "代码许可与所引用模型的非商业研究限制需分别核对，暂缓推荐。"
+    },
+    {
+      "repo": "anhao/ai-pose-gallery-zh",
+      "source_url": "https://github.com/anhao/ai-pose-gallery-zh/blob/a74be33039a300bcb4fc6286f5e8ee12cd2d7a28/README.md",
+      "reason": "README 声明仅限个人学习等用途，与仓库 MIT 标识的适用范围有待确认。"
+    }
+  ]
+}
