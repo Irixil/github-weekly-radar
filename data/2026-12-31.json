@@ -1,0 +1,225 @@
+{
+  "issue_date": "2026-12-31",
+  "source_urls": [
+    "https://github.com/trending?since=weekly",
+    "https://github.com/trending/python?since=weekly",
+    "https://github.com/trending/typescript?since=weekly",
+    "https://github.com/trending/javascript?since=weekly",
+    "https://github.com/trending/go?since=weekly",
+    "https://github.com/trending/rust?since=weekly",
+    "https://github.com/trending/swift?since=weekly",
+    "https://github.com/trending/dart?since=weekly",
+    "https://github.com/trending/java?since=weekly"
+  ],
+  "candidate_count": 126,
+  "eligible_count": 115,
+  "history_count": 284,
+  "unseen_count": 78,
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "cheaper-inference/OmniRoute",
+      "repo_id": "R_kgDORPf6yg",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "weekly_stars": 2275,
+      "total_stars": 98113,
+      "forks": 15768,
+      "language": "TypeScript",
+      "license": "MIT",
+      "last_push_at": "2026-12-31T02:21:03Z",
+      "source_revision": "26d9ccce81f8e266d867040e1b50c1f1c7324429",
+      "evidence_url": "https://github.com/cheaper-inference/OmniRoute/blob/26d9ccce81f8e266d867040e1b50c1f1c7324429/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/typescript?since=weekly",
+          "rank": 6,
+          "captured_at": "2026-12-31T10:25:03.539726+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "把多家模型服务接到一个接口，按配置选择或切换服务商。",
+      "fit_short": "应用需要使用多个模型服务并管理请求路由时。",
+      "project_fit": "应用需要使用多个模型服务并管理请求路由时。",
+      "example": "例如给测试应用配置两个模型服务，在首选服务不可用时尝试备用服务。",
+      "difficulty": "中",
+      "cost": "代码采用 MIT 许可。模型服务及部署资源可能收费。",
+      "caution": "切换服务商可能改变数据流向和输出。检查密钥权限与服务条款。",
+      "first_step": "先用虚构请求阅读路由配置，确认备用服务和费用边界。",
+      "diagram_title": "从模型请求到服务路由",
+      "diagram_steps": [
+        "应用模型请求",
+        "按配置选择服务",
+        "返回模型响应"
+      ]
+    },
+    {
+      "rank": 2,
+      "repo": "Ikaleio/dubias",
+      "repo_id": "R_kgDOUZFGEQ",
+      "url": "https://github.com/Ikaleio/dubias",
+      "weekly_stars": 1981,
+      "total_stars": 8991,
+      "forks": 246,
+      "language": "TypeScript",
+      "license": "MIT",
+      "last_push_at": "2026-12-30T13:57:01Z",
+      "source_revision": "4c8cc81a3c9ca58a08b5129bd63ec5dfa2a5718c",
+      "evidence_url": "https://github.com/Ikaleio/dubias/blob/4c8cc81a3c9ca58a08b5129bd63ec5dfa2a5718c/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/typescript?since=weekly",
+          "rank": 9,
+          "captured_at": "2026-12-31T10:25:03.539726+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "通过模型的回答特征，辅助判断接口背后的模型是否与声明一致。",
+      "fit_short": "需要调查模型接口输出是否异常时。",
+      "project_fit": "需要调查模型接口输出是否异常时。",
+      "example": "例如比较两组整数生成回答的统计特征，查看模型指纹评分。",
+      "difficulty": "中",
+      "cost": "代码采用 MIT 许可。调用模型接口可能产生费用。",
+      "caution": "指纹评分不能单独证明模型身份。结果可能受采样设置和模型更新影响。",
+      "first_step": "先阅读评分方法，用已知来源的公开样例理解结果。",
+      "diagram_title": "从模型回答到指纹评分",
+      "diagram_steps": [
+        "模型回答样本",
+        "分析数字分布",
+        "查看指纹评分"
+      ]
+    },
+    {
+      "rank": 3,
+      "repo": "OpenBMB/VoxCPM",
+      "repo_id": "R_kgDOPwqvLQ",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "weekly_stars": 1958,
+      "total_stars": 46777,
+      "forks": 5294,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "last_push_at": "2026-11-09T07:36:59Z",
+      "source_revision": "300e4260b509066151d623dc9c0aa922cf82232b",
+      "evidence_url": "https://github.com/OpenBMB/VoxCPM/blob/300e4260b509066151d623dc9c0aa922cf82232b/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/python?since=weekly",
+          "rank": 15,
+          "captured_at": "2026-12-31T10:25:04.229246+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "把文字合成为语音，支持多语言和声音风格控制。",
+      "fit_short": "需要为演示或无障碍内容制作语音时。",
+      "project_fit": "需要为演示或无障碍内容制作语音时。",
+      "example": "例如把一段中文产品说明合成为旁白，检查发音和停顿。",
+      "difficulty": "中",
+      "cost": "代码和模型权重采用 Apache 2.0 许可。本地推理需要计算资源。",
+      "caution": "声音克隆需要明确授权。合成内容应标识，生成质量需要人工检查。",
+      "first_step": "先用不含个人信息的短句评估合成语音。",
+      "diagram_title": "从文字到合成语音",
+      "diagram_steps": [
+        "输入文字与风格",
+        "模型生成语音",
+        "得到音频"
+      ]
+    },
+    {
+      "rank": 4,
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "repo_id": "R_kgDOVXjgVA",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "weekly_stars": 1864,
+      "total_stars": 6025,
+      "forks": 463,
+      "language": "Rust",
+      "license": "GPL-2.0",
+      "last_push_at": "2026-12-31T02:21:04Z",
+      "source_revision": "445763199a7b778af59572ab4553f625714ebc49",
+      "evidence_url": "https://github.com/physicsdolphin/nv-uefi-unlocker/blob/445763199a7b778af59572ab4553f625714ebc49/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending/rust?since=weekly",
+          "rank": 9,
+          "captured_at": "2026-12-31T10:25:05.792553+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "研究部分 NVIDIA 显卡在启动阶段的计算限制与硬件配置。",
+      "fit_short": "需要了解特定显卡的兼容性和限制时。",
+      "project_fit": "需要了解特定显卡的兼容性和限制时。",
+      "example": "例如查阅项目兼容性说明，比较不同显卡系列的支持范围。",
+      "difficulty": "高",
+      "cost": "项目代码采用 GPL 2.0，显卡固件有独立版权。",
+      "caution": "项目会影响启动阶段的显卡状态。兼容性与系统安全风险需充分评估。",
+      "first_step": "先阅读兼容性矩阵和风险说明，确认是否适合研究。",
+      "diagram_title": "从硬件信息到兼容性判断",
+      "diagram_steps": [
+        "显卡与系统信息",
+        "对照支持条件",
+        "查看兼容性说明"
+      ]
+    },
+    {
+      "rank": 5,
+      "repo": "Gamer92000/echo-dot-assist",
+      "repo_id": "R_kgDOUkoWcA",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "weekly_stars": 1662,
+      "total_stars": 4712,
+      "forks": 422,
+      "language": "C",
+      "license": "MIT",
+      "last_push_at": "2026-12-31T01:51:52Z",
+      "source_revision": "f2e096b6cdacb07310b6397d9728ab76ab60047b",
+      "evidence_url": "https://github.com/Gamer92000/echo-dot-assist/blob/f2e096b6cdacb07310b6397d9728ab76ab60047b/README.md",
+      "sources": [
+        {
+          "url": "https://github.com/trending?since=weekly",
+          "rank": 11,
+          "captured_at": "2026-12-31T10:25:02.237780+08:00"
+        }
+      ],
+      "verified_runtime": false,
+      "change": "首次推荐",
+      "summary": "尝试把旧款 Echo 设备改作 Home Assistant 的本地语音终端。",
+      "fit_short": "有闲置且受支持的设备，想研究本地语音集成时。",
+      "project_fit": "有闲置且受支持的设备，想研究本地语音集成时。",
+      "example": "例如评估一台旧音箱能否作为家庭自动化系统的语音输入端。",
+      "difficulty": "高",
+      "cost": "项目代码采用 MIT 许可。需要兼容硬件与本地服务。",
+      "caution": "项目未经充分审计，改动设备系统可能导致设备无法启动，并有网络安全风险。",
+      "first_step": "先核对设备型号和安全文档，评估恢复条件。",
+      "diagram_title": "从语音到本地助手",
+      "diagram_steps": [
+        "设备接收语音",
+        "本地组件传递音频",
+        "家庭助手处理语音"
+      ]
+    }
+  ],
+  "schema_version": 3,
+  "timezone": "Asia/Shanghai",
+  "editor_note": "需要统一模型接口，可先了解 OmniRoute；研究语音合成可看 VoxCPM。其余项目涉及模型指纹、显卡研究和本地语音设备。",
+  "exclusions": [
+    {
+      "repo": "BaaRai/ARTEX",
+      "source_url": "https://github.com/BaaRai/ARTEX/blob/593cee1df8cef09eb9bc04c7190c74dc7b36aabb/README.md",
+      "reason": "README 将额外使用条款与 AGPL 许可并列，适用范围需进一步确认。"
+    },
+    {
+      "repo": "hacksider/Deep-Live-Cam",
+      "source_url": "https://github.com/hacksider/Deep-Live-Cam/blob/09fea18cb58980e9c60f2916ded0cb5ec7396619/README.md",
+      "reason": "代码许可与所引用模型的非商业研究限制需分别核对。"
+    },
+    {
+      "repo": "anhao/ai-pose-gallery-zh",
+      "source_url": "https://github.com/anhao/ai-pose-gallery-zh/blob/a74be33039a300bcb4fc6286f5e8ee12cd2d7a28/README.md",
+      "reason": "README 对用途和图片有额外限制，MIT 标识仅覆盖部分代码，暂缓推荐。"
+    }
+  ]
+}
